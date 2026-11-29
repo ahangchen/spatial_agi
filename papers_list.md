@@ -6101,3 +6101,30 @@
    - 关键词: 3D交互预演3DIR, 响应感知物体分组, 持久抓取记忆, 接触结构精修, 预演对齐视频生成RAVG, 物理-视觉解耦, 材质/视角可编辑, 夹爪偏移-79~84%
    - 文档: papers/2026-11-28_05_RehearsalWorld_Physically_Consistent_Editable_Robot_World_Models.md
    - 亮点: 显式3D表示=可施加约束的状态空间；"共同运动"定义物体的动力学分组观；附着关系是需持久记忆的一等状态；反事实推演(改材质/视角)因解耦而廉价
+
+## 2026-11-30 研究的论文（精选5篇）
+
+1. **Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction** - arXiv:2611.33964
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 长序列重建, 具身先验, Sim(3)对齐, 地面尺度锚, KITTI
+   - 文档: papers/2026-11-30_01_Embodied-VGGT_Preserving_Reliable_Local_Geometry_Long_Sequence_Reconstruction.md
+
+2. **Parsing Visual Latents for Multimodal Spatial Reasoning (LatentParse)** - arXiv:2611.31021
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 训练无关, 潜在特征解析, 跨编码器共识, 相机运动理解
+   - 文档: papers/2026-11-30_02_LatentParse_Parsing_Vision_Latent_Features_Multimodal_Spatial_Reasoning.md
+
+3. **A Mesh for Every Moment (MEMO)** - arXiv:2611.34939
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 动态3DGS, 逐帧网格, 高斯过程运动模型, Blender-Moments基准
+   - 文档: papers/2026-11-30_03_MEMO_A_Mesh_for_Every_Moment_Dynamic_Scene_Per_Frame_Mesh_Reconstruction.md
+
+4. **Do We Still Need Reinforcement Learning When We Can Read the World Model?** - arXiv:2611.34656
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 策略合成, 可读世界模型, LLM编码智能体, 零试错
+   - 文档: papers/2026-11-30_04_Do_We_Still_Need_RL_When_We_Can_Read_the_World_Model.md
+
+5. **Can Visual World Models See Force?** - arXiv:2611.34422
+   - 相关性: ⭐⭐⭐⭐
+   - 关键词: 力感知, 表征探针, 世界模型评测, VLA物理理解
+   - 文档: papers/2026-11-30_05_Can_Visual_World_Models_See_Force.md
