@@ -6128,3 +6128,35 @@
    - 相关性: ⭐⭐⭐⭐
    - 关键词: 力感知, 表征探针, 世界模型评测, VLA物理理解
    - 文档: papers/2026-11-30_05_Can_Visual_World_Models_See_Force.md
+
+## 2026-12-01 研究的论文（精选5篇）
+
+1. **TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents** - arXiv:2611.37387
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 原生4D生成, 时间结构化潜表示, 几何-外观解耦, 原生4DGS解码器, 双四元数旋转, 每高斯时间偏移, Temporal Slat DiT, 45K动画序列/108万帧
+   - 文档: papers/2026-12-01_01_TESLA_Native_4D_Gaussian_Splatting_Generation_Temporally_Structured_Latents.md
+   - 亮点: 绕过"视频生成→重建"中间环节直接前馈输出原生4DGS；先稀疏结构序列后稠密外观的两阶段把4D生成复杂度釜底抽薪；任意视角×任意时刻渲染——空间想象引擎表示层的原生4D样板
+
+2. **RoboProbe: Benchmarking Physical Plausibility of Robot World Models** - arXiv:2611.32152
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 物理合理性评测, 五定律专属指标, 接触保真, 物体持存, 不可穿透, 刚性残差, 盲审agentic自审, RP-Bench 761标注, 违规帧定位, AUROC 0.894
+   - 文档: papers/2026-12-01_02_RoboProbe_Benchmarking_Physical_Plausibility_Robot_World_Models.md
+   - 亮点: 把"物理合理吗"编译成五个可测量的几何谓词，VLM只做局部是非判断；违规帧定位中位偏差0.5-7帧；与Gemini 4 Argon的0.828对比证明纯语义判卷不可靠——世界模型物理验收标准
+
+3. **BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving** - arXiv:2611.36334
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 七相机环视世界模型, 状态-外观解耦, 28块因果DiT, 稀疏rig邻接注意力, 四阶段课程, Antiphon Forcing, 双角色LoRA, rotary重定基, 10.85FPS, 209s稳定rollout, 3DGS修复器
+   - 文档: papers/2026-12-01_03_BoschDreams7V_Controllable_Surround_View_Video_World_Model_Long_Horizon_Driving.md
+   - 亮点: 物理交给规则引擎、渲染交给DiT的双重解耦；记忆写入与去噪分声部解决负梯度对齐（late-FVD -68%）；实时七路同步超过传感器时钟——空间世界模型从论文走向产线的工业蓝本
+
+4. **SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence** - arXiv:2611.36849
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 具身空间心智理论, 主体间空间智能, 三层14任务, 视角/可见性, 信念归因与修订, 二阶信念, 多智能体协作, VirtualHome, 1172题, VLM仅61.1%
+   - 文档: papers/2026-12-01_04_SpatialToM_Multi_Agent_Theory_of_Mind_Embodied_Spatial_Intelligence.md
+   - 亮点: 把空间智能定义为 egocentric→intersubjective：他人是进入被遮挡世界的认知透镜；oracle物理记录61.1%→87.1%但信念重构/知行差距仍是瓶颈——Spatial AGI路线图补上社会空间层
+
+5. **Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning (CoDance)** - arXiv:2611.36916
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 耦合策略优化, 物理感知反馈, 分层奖励归一化, 推理器-生成器失配, 嵌套rollout信用分配, CoTracker3点轨迹reward, Physics-IQ 48.3, WorldArena 41.5%
+   - 文档: papers/2026-12-01_05_Aligning_Physical_Reasoning_Video_Generation_Coupled_Reinforcement_Learning.md
+   - 亮点: 揭示reasoner即encoder架构下单边更新制造失配——推理与生成必须耦合训练；物理一致性提升兑现为闭环规划成功率14.0%→41.5%，完成"物理对齐→规划效用"因果链
