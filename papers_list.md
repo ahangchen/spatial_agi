@@ -6160,3 +6160,35 @@
    - 关键词: 耦合策略优化, 物理感知反馈, 分层奖励归一化, 推理器-生成器失配, 嵌套rollout信用分配, CoTracker3点轨迹reward, Physics-IQ 48.3, WorldArena 41.5%
    - 文档: papers/2026-12-01_05_Aligning_Physical_Reasoning_Video_Generation_Coupled_Reinforcement_Learning.md
    - 亮点: 揭示reasoner即encoder架构下单边更新制造失配——推理与生成必须耦合训练；物理一致性提升兑现为闭环规划成功率14.0%→41.5%，完成"物理对齐→规划效用"因果链
+
+## 2026-12-02 研究的论文（精选5篇）
+
+1. **ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation** - arXiv:2611.39215
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: Gaussian世界模型剪枝, 动作敏感度, 雅可比随机投影, 免训练, PhysMani-Bench, 渲染质量与成功率解耦, 97%剪枝不掉点, 显存3.6→2.2GiB
+   - 文档: papers/2026-12-02_01_ActPrune_Action_Sensitive_Pruning_Gaussian_World_Models_Robotic_Manipulation.md
+   - 亮点: 证明剪枝世界模型的渲染质量与策略成功率几乎反转（PSNR最高10.8dB的准则成功率仅37.3%，渲染最差4.0dB的ActPrune反超全模型46.3% vs 44.7%）——空间表示该保留什么由读它的策略决定，确立"决策感知空间表示"设计公理
+
+2. **Robo3D-VLM: Grounding Embodied Reasoning in 3D for Robotic Manipulation** - arXiv:2611.38702
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 3D具身推理链, 像素对齐3D编码, (u,v,d)统一表示, GRPO RFT, 3D可验证奖励, Robo3D-3M 3M样本, Robo3D-Bench 1400题, 零动作训练
+   - 文档: papers/2026-12-02_02_Robo3D-VLM_Grounding_Embodied_Reasoning_in_3D_Robotic_Manipulation.md
+   - 亮点: 首个全链路3D接地VLM（指代/功能/放置/物体轨迹/末端轨迹），Robo3D-Bench 72.0% vs 基线≤9.1%；零动作训练真机Franka 88.0%（+38点）——空间推理本身可替代动作数据成为操作泛化主引擎
+
+3. **Structured 3D Scene Representations Improve VLM Spatial Reasoning** - arXiv:2611.38360
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 文本化公制3D清单, oracle实验, Pi3X公制重建, SAM 3开放词汇分割, 跨视角体素关联, 误差注入实验, 覆盖优先于精度, 检测指标错位
+   - 文档: papers/2026-12-02_03_Structured_3D_Scene_Representations_Improve_VLM_Spatial_Reasoning.md
+   - 亮点: 真值清单让Gemini 3.8 Flash从68.6%跳到94.8%（+26.2点）证明VLM缺几何不缺推理；误差注入显示漏检损失2/3增益而误检几乎无害——感知评测应以下游推理增益为准，覆盖>精度
+
+4. **VLA³: Towards Native Spatial Super-Sensing in Vision Language Action Model** - arXiv:2611.40705
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 原生空间超感知, MoT双专家(34B MoE理解+2B稠密动作), 单阶段三目标, 稠密几何重建, flow matching, 渲染对齐Plücker, VLA-PI基线+11.67%, 文本3D数据路线证伪
+   - 文档: papers/2026-12-02_04_VLA3_Native_Spatial_Super_Sensing_Vision_Language_Action_Model.md
+   - 亮点: 轻量专家+重建目标在标准MoT骨干上激发原生几何能力（OOD未见物体40.91%、空间VQA 57.4、通用保持53.1）；关键对照VLA-AR3D证明文本3D数据提QA不提操作——空间能力可以是被正确目标唤醒的骨干潜能
+
+5. **LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control** - arXiv:2611.41903
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 循环双流扩散Transformer, RGB-pointmap联合生成, stop-gradient横向, 多出口监督, Plücker射线场, RAAF渲染对齐动作场, 参数-35.7%, 策略增强+61.8pp
+   - 文档: papers/2026-12-02_05_LoopCA_Joint_Embodied_4D_World_Modeling_Looped_Computation_Aligned_Camera_Action.md
+   - 亮点: 把相机与动作渲染到同一像素网格解决异构条件耦合；循环多出口提供算力旋钮（两环-25.7%延迟仅损0.15dB）；生成视角使操作成功率+61.8pp——世界模型价值由下游策略提升度量
