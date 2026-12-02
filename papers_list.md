@@ -6192,3 +6192,35 @@
    - 关键词: 循环双流扩散Transformer, RGB-pointmap联合生成, stop-gradient横向, 多出口监督, Plücker射线场, RAAF渲染对齐动作场, 参数-35.7%, 策略增强+61.8pp
    - 文档: papers/2026-12-02_05_LoopCA_Joint_Embodied_4D_World_Modeling_Looped_Computation_Aligned_Camera_Action.md
    - 亮点: 把相机与动作渲染到同一像素网格解决异构条件耦合；循环多出口提供算力旋钮（两环-25.7%延迟仅损0.15dB）；生成视角使操作成功率+61.8pp——世界模型价值由下游策略提升度量
+
+## 2026-12-03 研究的论文（精选5篇）
+
+1. **PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes** - arXiv:2612.01495
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 3DGS SLAM在线物理建图, DINOv3特征复用, 类别先验融合, 不确定性分层, 高斯过程测量传播, 主动测量选择, 密度误差减半, <2s/场景
+   - 文档: papers/2026-12-03_01_PhysMap_Online_Gaussian_Splatting_Mapping_Physical_Parameters_Interactive_Scenes.md
+   - 亮点: 首个在建图过程中在线估计全场景物理参数（ρ/E/ν）的系统——一份DINOv3特征四种用途（查询/物理/材质/回环），测量像相机帧一样进入地图并用GP传播修正相似物体；空间地图从"知道在哪"升级为"知道摸起来怎样"，为世界模型提供物理接地的状态初始化器
+
+2. **OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding** - arXiv:2612.01380
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 空间记忆分层, PSM持久几何/TSS瞬态语义, Q-Graph查询自适应图, Node/Edge/Review三Agent, Q-Release用后即弃, 渲染即记忆访问, 粒度错配, 共图公平对比
+   - 文档: papers/2026-12-03_02_OnQue_Spatial_Memory_Query_adaptive_Agentic_Graphs_Streaming_3D_Visual_Grounding.md
+   - 亮点: 证明语义不需要被永久缓存——几何外观是可再生证据的持久基底，语义组织是查询时临时构建、用完即弃的计算；定位精度超流式/离线基线且存储/时间/显存三降，确立"按可再生性设计空间记忆"的新范式
+
+3. **GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation** - arXiv:2612.01342
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 3DGS世界动作模型, GSVAE高斯网格压缩, 3D锚点空间对齐, 跨视角一致性约束, 3D相对注意力, 解耦flow timesteps, WAM/WM双模式, 前馈结构化高斯网格
+   - 文档: papers/2026-12-03_03_GSWAM_Unified_Gaussian_World_Action_Model_Robotic_Manipulation.md
+   - 亮点: 填补"3D世界模型不出动作、2D WAM没几何"的空白——动作锚定末端位置、场景latent锚定高斯patch中心，联合分布p(场景,动作)首次有了真实几何载体；网格化+VAE适配层是无序3D数据进入生成模型的可行通路，3D锚点正在成为空间智能的主键
+
+4. **SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents** - arXiv:2612.02447
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 免训练空间agent, 确定性几何委托, 共享prefill并行投票, 单趟重建跟踪(DA3+SAM3.1), 视点中心文本图, 4B七基准第一52.8%, 快2.7-10.6×, PawPrints基准
+   - 文档: papers/2026-12-03_04_SpatialPaw_Delegating_Spatial_Reasoning_Fast_Lightweight_Training_Free_Agents.md
+   - 亮点: 定量揭示小模型agent约50%步骤报错且修订失效、大模型解码主导延迟——解法是删除代码环节：VLM只输出几token选择，几何全委托确定性模块；2B管线≈4B基座证明架构收益大于参数收益，端侧Spatial AGI应"职责最小化+确定性委托"
+
+5. **LeanWAM: Lean Imagination for Efficient World Action Model Training** - arXiv:2612.02077
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: WAM训练效率, future token层旁路, 边界锚定路由(头2+尾K-2), U形层敏感度, 线性readout证据链, 零新增参数, 训练推理同构, 三范式通用, GFLOPs-2.04×
+   - 文档: papers/2026-12-03_05_LeanWAM_Lean_Imagination_Efficient_World_Action_Model_Training.md
+   - 亮点: 指出WAM训练的future token全深度处理是从视频生成继承的结构性冗余——观测流是空间知识载体（全程精炼）、未来流是消费者（浅进深出）；联合/逆动力学/纯表示三范式通用省2×算力且成功率持平或更高，确立"模态角色决定计算深度"的多流架构设计定律

@@ -1,0 +1,2850 @@
+{
+ "papers": [
+  {
+   "id": "2611.41449",
+   "title": "A Dataset and Benchmark for End-of-Life Desktop Disassembly",
+   "summary": "End-of-life (EoL) desktop disassembly requires understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.41449",
+   "pdf_url": "https://arxiv.org/pdf/2611.41449",
+   "authors": "Chang Liu, Haiyang Zhao, Jiurun Song, Badrinath Balasubramaniam, Jiachen Li, Zhiwen Fan, Sara Behdad, Yu She, Beiwen Li, Xiao Liang, Minghui Zheng",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.41145",
+   "title": "GT-VLM: Learning to Reason and Act with Geometry Tokens",
+   "summary": "Vision-language models achieve strong semantic understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.41145",
+   "pdf_url": "https://arxiv.org/pdf/2611.41145",
+   "authors": "Chen Xun, Xuefeng Chen, Linbo Zhai, Bin Wang, Likui Zhang, Tianle Zhang, Jiaming Liang, Tianchen Deng",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.40705",
+   "title": "VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model",
+   "summary": "Built upon remarkable advances in large language models (LLM) and vision-language models (VLM",
+   "arxiv_url": "https://arxiv.org/abs/2611.40705",
+   "pdf_url": "https://arxiv.org/pdf/2611.40705",
+   "authors": "Ziyang Liu, Jamie Tang, Yongyao Jiang, Tian Lan, Hongbin Xu, Yanzhao Yu, Sheng Chen, Peiyu He, Xue Xu, Yuanfei Luo, Xueqian Wang, Yangang Zhang, Hang Li",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.39740",
+   "title": "SpatialProbe: Diagnosing Internal 3D Representations of Vision-Language Models for Fine-Grained Spatial Reasoning",
+   "summary": "Current vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2611.39740",
+   "pdf_url": "https://arxiv.org/pdf/2611.39740",
+   "authors": "Jingwen Yang, Yifan Yin, Jianwen Xie, Tianmin Shu",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.38702",
+   "title": "Robo3D-VLM: Grounding Embodied Reasoning in 3D for Robotic Manipulation",
+   "summary": "Generalizable robotic manipulation requires embodied reasoning: understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.38702",
+   "pdf_url": "https://arxiv.org/pdf/2611.38702",
+   "authors": "Mingchao Qi, Zihao Liu, Yuanjin Li, Jie Li, Yuebo Meng, Xing Liu, Zhengxiong Liu, Panfeng Huang",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.38666",
+   "title": "S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning",
+   "summary": "Learning from human experience is central to embodied foundation models, yet requires accurate 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.38666",
+   "pdf_url": "https://arxiv.org/pdf/2611.38666",
+   "authors": "Weibo Li, Yuchen Deng, Sipeng Zheng, Ziheng Xi, Wanpeng Zhang, Zongqing Lu",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.38272",
+   "title": "Send Probabilities, Not Answers: False Alarms Compound in Multi-Camera VLM Agent Teams",
+   "summary": "In multi-view scene understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.38272",
+   "pdf_url": "https://arxiv.org/pdf/2611.38272",
+   "authors": "Yu Chang, Anzhe Cheng, Jiahao Chen, Shahin Nazarian, Paul Bogdan",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.34778",
+   "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+   "summary": "Recent vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2611.34778",
+   "pdf_url": "https://arxiv.org/pdf/2611.34778",
+   "authors": "Yuxiang Lai, Jike Zhong, Yu-Jhe Li, Lan Wang, Chengzhi Liu, Youbao Tang, Ming Li, Xi Xiao, Xiaofeng Yang, Liang Zhao, Zheda Mai, Ruixi Fan",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.33775",
+   "title": "CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination",
+   "summary": "Diagnosis of congenital heart disease (CHD) requires understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.33775",
+   "pdf_url": "https://arxiv.org/pdf/2611.33775",
+   "authors": "Gautham Krishnan P, Shrisharanyan Vasu, Aniketh Vijesh, Rajagopalan Rameshbabu, Harikrishnan Anil Maya, Sarin Xavier, Mahesh Kappanayil, Gilad Gressel",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.32152",
+   "title": "RoboProbe: Benchmarking Physical Plausibility of Robot World Models",
+   "summary": "Evaluating the physical plausibility of generated videos is critical for reliable robotic planning with world models. These videos inform action proposal and assessment before real-world execution, so undetected physical violations can lead to erroneous assessments of action feasibility and safety. Yet current video generators often produce physically implausible interactions. Detecting such violations directly with vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2611.32152",
+   "pdf_url": "https://arxiv.org/pdf/2611.32152",
+   "authors": "Zhuoying Yang, Jiachen Ni, Yichen Guo, Xiaoshan Wu, Mengyu Wang",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.30308",
+   "title": "ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models",
+   "summary": "Vision-language-action (VLA) models integrate visual perception and language understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.30308",
+   "pdf_url": "https://arxiv.org/pdf/2611.30308",
+   "authors": "Yunhe Zhang, Long Gao, Yuedong Fu, Gang He, Li Xu, Chang Wu, Yuqi Zhu, Pengyu Li",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.30226",
+   "title": "VeriWorld: A Verifiable Visual SWE-Bench for Spatial Reasoning in 3D Environments",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2611.30226",
+   "pdf_url": "https://arxiv.org/pdf/2611.30226",
+   "authors": "Yan Zheng, ShengYun Peng, Xuyao Liang, Xiaoyan Cong, Nuo Chen, Bangya Liu, Zihan Wang, Wenyan Cong, Zhiwen Fan, Zhangyang Wang",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.29167",
+   "title": "Decoupling Perception from Generation for Agentic 3D CT Report Generation",
+   "summary": "Chest CT reports repeatedly assess the same anatomical regions for findings and their attributes, such as whether a lung nodule is present and where it is located. These assessments suggest learning to answer visual questions directly, rather than coupling perception to open-ended text generation. Yet current CT report generation models largely follow generic vision-language modeling, which may miss subtle abnormalities when training data are limited. We therefore formulate report generation as a set of visual question-answering decisions coordinated by a large language model (LLM) agent. This decouples visual perception from reasoning and report writing: perception can be learned as a discriminative, non-generative task, while the LLM focuses on reasoning over patient context and posing relevant visual queries. We introduce Rad-VL-JEPA, which unifies report retrieval, finding recognition, and fine-grained attribute characterization through vision-language joint-embedding prediction. Building on this perception module, an agent trained with reinforcement learning (RL) acquires patient-specific visual evidence, while a separate editor incorporates the evidence into the final report, further separating evidence acquisition from report realization. Experiments show that Rad-VL-JEPA achieves strong performance on fine-grained CT understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.29167",
+   "pdf_url": "https://arxiv.org/pdf/2611.29167",
+   "authors": "Chenyu Wang, Mingyu Chen, Wenchao Li, Kayhan Batmanghelich",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.28124",
+   "title": "ReMiC: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering",
+   "summary": "3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.28124",
+   "pdf_url": "https://arxiv.org/pdf/2611.28124",
+   "authors": "Bangfeng Yan, Chaoning Zhang, Yuanhao Liu, Pengcheng Zheng, Mengyuan Li, Wei Dong, Sheng Zheng, Yang Yang",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.27915",
+   "title": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2611.27915",
+   "pdf_url": "https://arxiv.org/pdf/2611.27915",
+   "authors": "Chi Yan, Guoyang Zhao, Wentao Yuan, Yixiao Ge, Yanning Zhou, Dan Xu",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.25722",
+   "title": "DACA: Dual-Anchor Collaborative Agent for Zero-Shot 3D Visual Grounding",
+   "summary": "3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.25722",
+   "pdf_url": "https://arxiv.org/pdf/2611.25722",
+   "authors": "Jiaming Liu, Linghe Kong, Guixu Zhang, Huaxi Huang",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.20767",
+   "title": "UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization",
+   "summary": "Embodied capabilities such as visual grounding, spatial reasoning, navigation, and driving understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.20767",
+   "pdf_url": "https://arxiv.org/pdf/2611.20767",
+   "authors": "Tao Tao, Anke Tang, Enneng Yang, Zhi Hou, Xiaogang Wang, Dacheng Tao",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.19803",
+   "title": "Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning",
+   "summary": "Dynamic spatial reasoning from monocular video enables vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2611.19803",
+   "pdf_url": "https://arxiv.org/pdf/2611.19803",
+   "authors": "Rongxin Gao, Dongxuan Liu, Chu Li, Chengyang Ji, Jialing Huang, Runyu Chen, Kairun Wen, Chenxin Li, Jingrui Ye, Haosong Zhen, Xinghao Ding, Yue Huang, Yuzhi Huang, Xiaotong Tu, Jingyan Jiang",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.16727",
+   "title": "From Foundation VLM to Versatile Driving VLM: A Triplet Incremental Training Approach",
+   "summary": "Adapting general Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2611.16727",
+   "pdf_url": "https://arxiv.org/pdf/2611.16727",
+   "authors": "Shengtao Wu, Zichao Dong, Weixuan Qiao, Xiaolu Liu, Xin Zhan, Junbo Chen, Jianke Zhu",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.15680",
+   "title": "SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol",
+   "summary": "Despite impressive advances in large language models (LLM), vision-language models (VLM",
+   "arxiv_url": "https://arxiv.org/abs/2611.15680",
+   "pdf_url": "https://arxiv.org/pdf/2611.15680",
+   "authors": "Ameen Izhac, Nobuko Yoshida, Ronald Clark",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.02759",
+   "title": "Trace4D: Grounded Spatiotemporal Reasoning via 4D State Sequences",
+   "summary": "Understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.02759",
+   "pdf_url": "https://arxiv.org/pdf/2611.02759",
+   "authors": "Wooseok Jang, Seungryong Kim, Yan Lu, Lei Ji",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2611.00499",
+   "title": "Knowing Where to Look: Interactive Object Search via Spatial-Semantic Fusion",
+   "summary": "When searching for an object, humans naturally combine semantic intuition - reasoning about where the object is likely to be stored - with geometric awareness of what parts of the space are visible, occluded, or unexplored. Effective robot object search requires the same joint reasoning, yet existing methods rely on only one: geometric methods maintain principled spatial beliefs but lack deep semantic understanding",
+   "arxiv_url": "https://arxiv.org/abs/2611.00499",
+   "pdf_url": "https://arxiv.org/pdf/2611.00499",
+   "authors": "Aditya Agarwal, Lucy Cai, Kelly Lu, Travis Manderson, Nicholas Roy, Tomás Lozano-Pérez, Leslie Pack Kaelbling",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.37349",
+   "title": "TimeLineXR: An Interactive Exploration of Time in Vision-Language Models",
+   "summary": "Recently, it has been shown that vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2610.37349",
+   "pdf_url": "https://arxiv.org/pdf/2610.37349",
+   "authors": "Nidham Tekaya, Markus Passecker, Matthias Zeppelzauer",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.24676",
+   "title": "From Views to Worlds: Active Exploration over 3D Worlds for Vision-Language Models",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2610.24676",
+   "pdf_url": "https://arxiv.org/pdf/2610.24676",
+   "authors": "Qijian Tian, Jiayu Ying, Ke Fan, Lizhuang Ma, Xin Tan",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.23959",
+   "title": "Same Space or Not: Benchmarking Spatial Intelligence Through Cross-View Contradictions",
+   "summary": "Spatial intelligence, the capacity to represent and reason about physical space, underlies embodied perception and real-world visual understanding",
+   "arxiv_url": "https://arxiv.org/abs/2610.23959",
+   "pdf_url": "https://arxiv.org/pdf/2610.23959",
+   "authors": "Huizi Cao, Guanyu Xu, Zhixuan Liang, Ming Yin, Jiuxiang Gu, Manling Li, Mengdi Wang, Shilong Liu",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.22356",
+   "title": "DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models",
+   "summary": "Vision-language models still struggle to understand",
+   "arxiv_url": "https://arxiv.org/abs/2610.22356",
+   "pdf_url": "https://arxiv.org/pdf/2610.22356",
+   "authors": "Han Su, Meng Tian, Tianyu Huang, Mingyu Gao, Lennox Wei, Dongxu Li, Jianhua Han, Hang Xu, Xiaohe Wu, Wangmeng Zuo",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.20598",
+   "title": "DynThinker: Unifying Static 3D and Dynamic 4D Spatial Reasoning",
+   "summary": "Achieving general spatial intelligence requires a unified understanding",
+   "arxiv_url": "https://arxiv.org/abs/2610.20598",
+   "pdf_url": "https://arxiv.org/pdf/2610.20598",
+   "authors": "Qihang Cao, Haoyuan Li, Zihan Guo, Sensen Gao, Zihui Gao, Huixin Zhang, Fan He, Jianhua Han, Hang Xu, Xiaodan Liang, Jia-Wang Bian",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.20560",
+   "title": "PhySGA: A Physics-Space Grounded Agentic Framework for Generalizable and Interactive 3D Composition",
+   "summary": "3D",
+   "arxiv_url": "https://arxiv.org/abs/2610.20560",
+   "pdf_url": "https://arxiv.org/pdf/2610.20560",
+   "authors": "Weichen Lyu, Chong Xia, Mingyu Dong, Long Xu, Shengjun Zhang, Yueqi Duan",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.19502",
+   "title": "Holi-Spatial 360: Generative Reconstruction from Sparse Panoramas for Spatial Rendering and Intelligence",
+   "summary": "Spatial intelligence requires scalable 3D",
+   "arxiv_url": "https://arxiv.org/abs/2610.19502",
+   "pdf_url": "https://arxiv.org/pdf/2610.19502",
+   "authors": "Yuanyuan Gao, Zhirui Liu, Yuning Gong, Yifei Liu, Yifan Zhan, Kuixuan Jiao, Xiaolong Zhou, Yifan Yang, Hongjie Zhang, Xue Yang, Dan Xu, Zhihang Zhong",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.19266",
+   "title": "LAMP: 3D Source-Aware Lighting Estimation at Multiple Points",
+   "summary": "Existing illumination estimation methods primarily recover lighting distributions for rendering, but typically leave the contributions of individual physical light sources at specific scene locations implicit. We address this gap by leveraging the scene understanding",
+   "arxiv_url": "https://arxiv.org/abs/2610.19266",
+   "pdf_url": "https://arxiv.org/pdf/2610.19266",
+   "authors": "Yanqiao Wang, Jin Sun",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.19234",
+   "title": "Write Once, Plan Many: Building Reusable Visual Planning Systems from One Scene",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2610.19234",
+   "pdf_url": "https://arxiv.org/pdf/2610.19234",
+   "authors": "Ruixiao Yang, Yilun Hao, Mingxin Yu, Yang Zhang, Chuchu Fan",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.13035",
+   "title": "GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs",
+   "summary": "Multi-view representations enable pretrained image and video vision-language models to understand",
+   "arxiv_url": "https://arxiv.org/abs/2610.13035",
+   "pdf_url": "https://arxiv.org/pdf/2610.13035",
+   "authors": "Yongxin Zheng, Hao Wu, Fang Li, Hu Fu, Peiran Yin, Xudong Wang, Haozhe Hu, Xinghao Chen, Yunpu Ma, Wei Zhang, Xiaoyu Shen",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.11810",
+   "title": "Seek-and-View Reasoning for Multi-View Spatial Understanding",
+   "summary": "Existing multi-view spatial reasoning remains constrained by sparse and fixed viewpoints. Consequently, vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2610.11810",
+   "pdf_url": "https://arxiv.org/pdf/2610.11810",
+   "authors": "Qixiang Chen, Cheng Zhang, Fucai Ke, Chi-Wing Fu, Jianfei Cai, Jingwen Ye",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.07982",
+   "title": "M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding",
+   "summary": "Monocular metric depth estimation and 3D",
+   "arxiv_url": "https://arxiv.org/abs/2610.07982",
+   "pdf_url": "https://arxiv.org/pdf/2610.07982",
+   "authors": "Jinsong Zhang, Kejun Wu, Ming Zhu, Renjie Qiao, Chengtao Cai, Zhengguo Li",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.06611",
+   "title": "Lens3D: Target-Conditioned Visual Foveation for Fine-Grained 3D Understanding",
+   "summary": "Existing 3D",
+   "arxiv_url": "https://arxiv.org/abs/2610.06611",
+   "pdf_url": "https://arxiv.org/pdf/2610.06611",
+   "authors": "Junming Huang, Zini Chen, Shuaiying Hou, Chi Wang, Qiang Dai, Weiwei Xu",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.04206",
+   "title": "Fine-Tuning VLM for Enhancing AI's Spatial Intelligence: Understanding 3D and 2D Rotations",
+   "summary": "Spatial intelligence is a fundamental skill in multiple domains, such as Science, Technology, Engineering, and Mathematics (STEM), Medicine, Architecture, and Construction. Recent studies indicate that Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2610.04206",
+   "pdf_url": "https://arxiv.org/pdf/2610.04206",
+   "authors": "Uttamasha Monjoree, Wei Yan",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.04188",
+   "title": "Agentic AI with Structured CoT for Enhancing AI's Spatial Intelligence: Visualization and Reasoning of Rotation",
+   "summary": "Recent studies show that artificial intelligence (AI) with language and vision capabilities still experiences limitations in spatial reasoning. In this paper, we have studied the spatial capabilities of advanced generative AI to understand",
+   "arxiv_url": "https://arxiv.org/abs/2610.04188",
+   "pdf_url": "https://arxiv.org/pdf/2610.04188",
+   "authors": "Uttamasha Monjoree, Wei Yan",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.02021",
+   "title": "Task-Adaptive Grounded 3D-Programmers Using 2D VLMs",
+   "summary": "Recent vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2610.02021",
+   "pdf_url": "https://arxiv.org/pdf/2610.02021",
+   "authors": "Arman Raayatsanati, Sombit Dey, Anna-Maria Halacheva, Jan-Nico Zaech, Luc Van Gool, Danda Pani Paudel",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2610.00970",
+   "title": "RelationVGGT: Visual Geometry Transformers for 3D Spatial Relation Segmentation",
+   "summary": "Recent advances in 3D",
+   "arxiv_url": "https://arxiv.org/abs/2610.00970",
+   "pdf_url": "https://arxiv.org/pdf/2610.00970",
+   "authors": "Minsu Kim, Jaesung Choe, Jiwoo Lee, Yu-Chiang Frank Wang, Seon Joo Kim",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.40325",
+   "title": "WorldAuditBench: Interactive 3D World Auditing with Multimodal Agents",
+   "summary": "As interactive 3D",
+   "arxiv_url": "https://arxiv.org/abs/2609.40325",
+   "pdf_url": "https://arxiv.org/pdf/2609.40325",
+   "authors": "Ziyan Jiang, Jingbo Yang, Jiabao Ji, Yujian Liu, Qiucheng Wu, Tommi Jaakkola, Yang Zhang, Shiyu Chang",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.39238",
+   "title": "4MT-VLM: How Coarse Is a VLMs Cognitive Map?",
+   "summary": "An agent that moves must recognise a place from a viewpoint it has never seen. We introduce 4MT-VLM",
+   "arxiv_url": "https://arxiv.org/abs/2609.39238",
+   "pdf_url": "https://arxiv.org/pdf/2609.39238",
+   "authors": "Markus Frey",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.39195",
+   "title": "Uruqi: Learning Spatial Cognition from Visual Experience",
+   "summary": "Spatial intelligence requires maintaining a coherent understanding",
+   "arxiv_url": "https://arxiv.org/abs/2609.39195",
+   "pdf_url": "https://arxiv.org/pdf/2609.39195",
+   "authors": "Shichao Li, Meiqi Wang, Fei Su, Zhicheng Zhao",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.37055",
+   "title": "Spatial-OPSD: Self-Improving Spatial Reasoning via Label-Free Self-Distillation",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2609.37055",
+   "pdf_url": "https://arxiv.org/pdf/2609.37055",
+   "authors": "Zhenyu Liu, Zhangquan Chen, Keyi Chen, Mingze Sun, Xiang An, Haodong Jing, Ruqi Huang",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.34630",
+   "title": "Long Time No See: Benchmarking VLMs for Out-of-Sight Spatiotemporal Reasoning in Egocentric Videos",
+   "summary": "Real-world AI systems must reason about objects that are no longer visible: an AR assistant guiding a user back to an object used earlier, a household robot retrieving an item someone put away. This requires not just recalling where an object was last seen, but updating its state when it is moved and retaining that update once it leaves view. We refer to this as out-of-sight spatiotemporal reasoning. We introduce Beyond3D, the first VQA benchmark to isolate this ability in dynamic egocentric video: every query targets an object that has been relocated and has since left the field of view. We create our questions from HD-EPIC annotations, building a visibility track for each dynamic object from its 3D",
+   "arxiv_url": "https://arxiv.org/abs/2609.34630",
+   "pdf_url": "https://arxiv.org/pdf/2609.34630",
+   "authors": "Fangzhou Ma, Ivo Alexander Ban, Eren Homburg, Gabriele Goletto, Rémi Pautrat, Mahdi Rad, Chiara Plizzari, Marc Pollefeys",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.32156",
+   "title": "AquaBEV-Nav: Learned BEV Occupancy for Underwater Navigation and Exploration",
+   "summary": "Safe underwater exploration requires a robot to understand",
+   "arxiv_url": "https://arxiv.org/abs/2609.32156",
+   "pdf_url": "https://arxiv.org/pdf/2609.32156",
+   "authors": "Trung Tien Dong, Zhenqi Wu, Sahasra Kondapalli, Jiayi Wu, Yi Sheng, Xiaomin Lin",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.29389",
+   "title": "Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2609.29389",
+   "pdf_url": "https://arxiv.org/pdf/2609.29389",
+   "authors": "Zexi Li, Yehang Zhang, Wenqian Li, Haojian Huang, Chenxu Wang, Chunyang Zhang, Shiyuan Deng, Yangkai Wei, Tianyi Zhang, Ruize Gao, Binghui Xie, Bohan Zhou, Jinghao Li, Kaiwen Zhou, Yifan Chang, James Cheng, Yinchuan Li",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.26793",
+   "title": "HARMONY: Hierarchical Agentic Reasoning for MONocular Image-to-Scene Synthesis",
+   "summary": "Compositional 3D",
+   "arxiv_url": "https://arxiv.org/abs/2609.26793",
+   "pdf_url": "https://arxiv.org/pdf/2609.26793",
+   "authors": "Shufan Sun, Chen Wang, Enxin Song, Jiatao Gu, Lingjie Liu",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.25841",
+   "title": "Metric-Bench: Exploring In-context Spatial Metric Reasoning in VLMs for Indoor Scenes",
+   "summary": "Metric reasoning is a critical and challenging task for Vision Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2609.25841",
+   "pdf_url": "https://arxiv.org/pdf/2609.25841",
+   "authors": "Yuling Xi, Haokai Zhang, Muzhi Zhu, Hao Zhong, Zongze Du, Hengyu Zhao, Chenchen Jing, Yufei Yin, Bin Qin, Yongjie Yang, Zhenbo Luo, Hao Chen, Chunhua Shen",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding",
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.24995",
+   "title": "MIGU: Multimodal Instruction Grounding under Uncertainty for Manipulation Planning",
+   "summary": "Understanding",
+   "arxiv_url": "https://arxiv.org/abs/2609.24995",
+   "pdf_url": "https://arxiv.org/pdf/2609.24995",
+   "authors": "Mingke Lu, Anxing Xiao, David Hsu",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2609.21323",
+   "title": "VeriFuse: Bounded Vision-Language Arbitration and Reason-Guided Refinement for Cooperative 3D Perception",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2609.21323",
+   "pdf_url": "https://arxiv.org/pdf/2609.21323",
+   "authors": "Hongyi Lin, Yiyao Liu, Qi Kang, Heye Huang, Yang Liu, Haris Koutsopoulos, Jinhua Zhao",
+   "submitted": "",
+   "queries": [
+    "VLM 3D understanding"
+   ]
+  },
+  {
+   "id": "2612.00190",
+   "title": "Large Language and Vision-Language Models as World Models: A Survey",
+   "summary": "Recent advances have reframed Artificial Intelligence (AI",
+   "arxiv_url": "https://arxiv.org/abs/2612.00190",
+   "pdf_url": "https://arxiv.org/pdf/2612.00190",
+   "authors": "Azmine Toushik Wasi, Sadia Tasnim Meem, Riashat Islam, Md Rizwan Parvez",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM",
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.30989",
+   "title": "WorldLeague: Benchmarking Physical Agency",
+   "summary": "AI",
+   "arxiv_url": "https://arxiv.org/abs/2611.30989",
+   "pdf_url": "https://arxiv.org/pdf/2611.30989",
+   "authors": "Xinyang Zhou, Qi Li, Xinchao Wang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2611.24327",
+   "title": "Pixel2Perspective: A Benchmark for Multi-Modal and Multi-View Generalization in Vision-Language Models",
+   "summary": "Embodied",
+   "arxiv_url": "https://arxiv.org/abs/2611.24327",
+   "pdf_url": "https://arxiv.org/pdf/2611.24327",
+   "authors": "Aditya Gandhamal, Aniruddh Sikdar, Arya Kishor, Suresh Sundaram",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2611.20956",
+   "title": "From Vision to Interaction: Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World",
+   "summary": "As AI",
+   "arxiv_url": "https://arxiv.org/abs/2611.20956",
+   "pdf_url": "https://arxiv.org/pdf/2611.20956",
+   "authors": "Yue Xu, Xiaoyu Qin, Sihan Zhao, Ze-en Xiong, Jia Jia",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2611.19138",
+   "title": "SuperGlance: Driving at a Glance with a Vision-Language Model",
+   "summary": "Autonomous driving is turning to vision-language-action models (VLAs). They answer and plan by decoding, one step at a time. Each step is another forward pass, so a plan can take over a second of GPU time. Embodied",
+   "arxiv_url": "https://arxiv.org/abs/2611.19138",
+   "pdf_url": "https://arxiv.org/pdf/2611.19138",
+   "authors": "Jieyuan Pei, Xin Yan, Mingwei Xu, Haiyi Zhang, Siyu Zou, Zhangyi Hu, Zhuoxuan Li, Yuguang Yang, Rongjunchen Zhang, Cheng Chi, Hui Xiong, Yan Wang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2611.10366",
+   "title": "CPNav: Calibrated Vision-Language Navigation for Object-Goal Search in Unseen Environments",
+   "summary": "Directing a robot to locate a target object in unseen environments remains a central challenge in embodied",
+   "arxiv_url": "https://arxiv.org/abs/2611.10366",
+   "pdf_url": "https://arxiv.org/pdf/2611.10366",
+   "authors": "Qizhao Chen, Yuanhong Zeng, Shoh Nishino, Anushri Dixit",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2610.37037",
+   "title": "Zooming without Zooming v2: From Seeing Details to Connecting Evidence for Generalizable Multimodal Perception",
+   "summary": "Multimodal perception forms the foundation of multimodal intelligence. In particular, spatial perception and multimodal long-context understanding are two pivotal tasks that underpin embodied",
+   "arxiv_url": "https://arxiv.org/abs/2610.37037",
+   "pdf_url": "https://arxiv.org/pdf/2610.37037",
+   "authors": "Lai Wei, Yatai Li, Liangbo He, Jun Lan, Renjie Gu, Linhan Cao, Junkai Lin, Huijia Zhu, Weiqiang Wang, Linghe Kong, Yue Wang, Zhuosheng Zhang, Weiran Huang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2610.36011",
+   "title": "E0.5: Scalable World-Action Modeling on 3D Foundation Models through Future Geometry Prediction and Backbone Mixtures",
+   "summary": "World-action models offer a promising framework for embodied",
+   "arxiv_url": "https://arxiv.org/abs/2610.36011",
+   "pdf_url": "https://arxiv.org/pdf/2610.36011",
+   "authors": "X-Era AI Lab Team, :, Jianhao Lai, Zhihao Zhan, Zhiquan Liao, Qichang Li, Shubin Chen, Zhiyuan Liu, Hongsen Lei, Jianman Lin, Zhihua Xu, Xiaoxin Lin, Ke Gong, Baiyue Gu, Shiming Chen, Junlin He, Longqi Yang, Junrong Xiao, Haolin Luo, Xiaojuan Su, Jianfeng Li, Yu Luo, Xu Sun, Likui Zhang, Jusheng Zhang , et al. (4 additional authors not shown)",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2610.29244",
+   "title": "Failure Modes of Vision-Language Models for Human Activity Understanding in Thermal HRI",
+   "summary": "Thermal cameras enable robots to perceive human activities in darkness while revealing less personally identifiable appearance information and fewer details of the surrounding environment than RGB cameras. As vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2610.29244",
+   "pdf_url": "https://arxiv.org/pdf/2610.29244",
+   "authors": "Han Hu, He Chen",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2610.18836",
+   "title": "Plan-Bench: Can Existing VLMs Go Well Beyond Perception to Reason and Plan in Embodied Worlds?",
+   "summary": "Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2610.18836",
+   "pdf_url": "https://arxiv.org/pdf/2610.18836",
+   "authors": "Juntong Feng, Qingan Liu, Jingru Dong, Yue Zhu, Weiming Zheng, Yujie Cheng, Xinzhe Han, Shuai Hao, Yunzhi Zhuge, Haiwen Diao, Huchuan Lu",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2610.15362",
+   "title": "LERR-Nav: Learning to Coordinate Exploration, Recovery, and Reminiscing for Object Navigation",
+   "summary": "Object Navigation in unseen environments remains a fundamental challenge in embodied",
+   "arxiv_url": "https://arxiv.org/abs/2610.15362",
+   "pdf_url": "https://arxiv.org/pdf/2610.15362",
+   "authors": "Jingzhi Huang, Junkai Huang, Yuhang Peng, Keyu Mu, Hailong Huang, Haoyang Yang, Renbo Luo, Lujia Wang, Yi Wang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2610.09294",
+   "title": "RT-Safe: Benchmarking Agent Safety in Real-Time Embodied Environment",
+   "summary": "Rapid progress in AI",
+   "arxiv_url": "https://arxiv.org/abs/2610.09294",
+   "pdf_url": "https://arxiv.org/pdf/2610.09294",
+   "authors": "Tianruo Rose Xu, Jiawei Ren, Yichi Yang, Zhaoxu Zheng, Lianhui Qin",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.38966",
+   "title": "Video2SwimFish: An Automated Pipeline for Reconstructing Controllable Fish Models and Biological Locomotion from Real Fish Videos",
+   "summary": "We present Video2SwimFish, an automated pipeline and benchmark for building controllable fish assets from real-fish videos for underwater embodied",
+   "arxiv_url": "https://arxiv.org/abs/2609.38966",
+   "pdf_url": "https://arxiv.org/pdf/2609.38966",
+   "authors": "Hangong Chen, Linfeng Cheng, Tahsin Zaman Jilan, Jiaye Wu, Lee Caesar, Ian Fuller Yantian Zha",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.38285",
+   "title": "GaugeVLM: Structuring Spatial Supervision with Measured Geometric Interventions",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2609.38285",
+   "pdf_url": "https://arxiv.org/pdf/2609.38285",
+   "authors": "Hongbo Wang, Zihan Lin, Wenkui Yang, Shiran Ge, Yuang Ai, Jie Cao, Huaibo Huang, Ran He",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.28366",
+   "title": "AnchorReasoning: A Visual Grounding and Causal Reasoning Dataset in Long-Tail Autonomous Driving Scenarios",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2609.28366",
+   "pdf_url": "https://arxiv.org/pdf/2609.28366",
+   "authors": "Zhipeng Bao, Wenjie Zhao, Tianle Zhu, Haohua Que, Chence Yang, Geng Yuan, Qianwen Li",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.24526",
+   "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination",
+   "summary": "Physical AI",
+   "arxiv_url": "https://arxiv.org/abs/2609.24526",
+   "pdf_url": "https://arxiv.org/pdf/2609.24526",
+   "authors": "Foundation Model, Li Auto Inc",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.19138",
+   "title": "In-Context Robot Learning with VLM Agents",
+   "summary": "Enabling robots to adapt to unfamiliar environments as readily as humans remains a moonshot goal of embodied",
+   "arxiv_url": "https://arxiv.org/abs/2609.19138",
+   "pdf_url": "https://arxiv.org/pdf/2609.19138",
+   "authors": "Dongzhou Cheng, Taoran Yi, Ye Fang, Xingwu Zhang, Fan Feng, Yixuan Li, Gengxiong Zhuang, Rongze Wang, Shuai Yang, Wei Song, Weizhi Xue, Minyan Wu, Jie Gui, Jiaqi Wang, Tong Wu",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.14615",
+   "title": "Open-UniMo: Towards Unified Motion-Language Understanding and Generation in the Open World",
+   "summary": "Unified motion generation and understanding is crucial for embodied",
+   "arxiv_url": "https://arxiv.org/abs/2609.14615",
+   "pdf_url": "https://arxiv.org/pdf/2609.14615",
+   "authors": "Guocun Wang, Kenkun Liu, Guorui Song, Jing Lin, Zhe Huang, Luyuan Zhang, Dake Zhong, Choo Sin Wai, Xiaoguang Han, Haoqian Wang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.09396",
+   "title": "VANTAGE-Bench: Evaluating the Infrastructure AI Gap in Vision-Language Models",
+   "summary": "As Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2609.09396",
+   "pdf_url": "https://arxiv.org/pdf/2609.09396",
+   "authors": "Zaid Pervaiz Bhat, Nimra Nayyar, Arihant Jain, Lap Fung Chan, John Suchanek, Yu Wang, Varun Praveen, Tomasz Kornuta, Vidya Nariyambut Murali",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.05594",
+   "title": "SceneMosaic: Efficient and Diverse Simulation-Ready Scene Generation via Hybrid Agentic Layout Evolution",
+   "summary": "Diverse and simulation-ready indoor scenes are essential for interactive entertainment and embodied",
+   "arxiv_url": "https://arxiv.org/abs/2609.05594",
+   "pdf_url": "https://arxiv.org/pdf/2609.05594",
+   "authors": "Xingjian Ran, Xiaoye Mo, Sihao Liu, Jianyu Zhang, Li Luo, Bo Dai",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2609.05583",
+   "title": "An overview of 3D Vision-Language Models",
+   "summary": "Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2609.05583",
+   "pdf_url": "https://arxiv.org/pdf/2609.05583",
+   "authors": "Márcus Lobo, Vitor Matias, Afonso Paiva, Jeová Farias, Tiago Novello, Moacir Ponti",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.30821",
+   "title": "Lucida: Parse, Generate, and Place for Composable Real-to-Sim Scene Modeling",
+   "summary": "Composable scene modeling aims to recover a real indoor scene as complete, editable object assets arranged as observed, giving robot simulation and embodied",
+   "arxiv_url": "https://arxiv.org/abs/2608.30821",
+   "pdf_url": "https://arxiv.org/pdf/2608.30821",
+   "authors": "Minghan Qin, Yuang Wang, Xiuyu Yang, Yushi Long, Yujian Zhang, Ruihuan Wang, Kai Ye, Yangang Zhang, Hang Li",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.30428",
+   "title": "Lies We Can See: Joint Verbal and Non-Verbal Deception by VLM Agents in Embodied Social Interactions",
+   "summary": "Strategic deception by LLM and VLM",
+   "arxiv_url": "https://arxiv.org/abs/2608.30428",
+   "pdf_url": "https://arxiv.org/pdf/2608.30428",
+   "authors": "Jaewoo Ahn, Junseo Kim, Hyunseo Kim, Heeseung Yun, Jaehyeon Son, Zsolt Kira, Gunhee Kim",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.29483",
+   "title": "GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation",
+   "summary": "Modern Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2608.29483",
+   "pdf_url": "https://arxiv.org/pdf/2608.29483",
+   "authors": "Arka Mukherjee, Soham Roy, Kartikeya Trivedi, Shreya Ghosh",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.23354",
+   "title": "OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation",
+   "summary": "Autonomous indoor navigation requires both semantic understanding and precise geometric control. We propose OptiSight, a hybrid framework that combines Vision-Language Model reasoning with deterministic visual servoing through a finite-state Chain-of-Thought architecture. Grounded-SAM localizes open-vocabulary targets, while camera projection geometry converts visual observations into navigation commands without requiring dense mapping. The VLM",
+   "arxiv_url": "https://arxiv.org/abs/2608.23354",
+   "pdf_url": "https://arxiv.org/pdf/2608.23354",
+   "authors": "Alperen Avan, Jordi Sanchez-Riera",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.21928",
+   "title": "GuardianBench: A Same-Scene Instruction-Contrastive Benchmark for Latent Contextual Risk in Embodied AI",
+   "summary": "In embodied",
+   "arxiv_url": "https://arxiv.org/abs/2608.21928",
+   "pdf_url": "https://arxiv.org/pdf/2608.21928",
+   "authors": "Zhesheng Zhang, Jiahao Lu, Wei Liu, Cong Pan, Jianhua Yang, Yixiang Chen, Hongyuan Yu, Mengqi Zhang, Kailin Lyu, Zhumin Chen, Keji He",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.18734",
+   "title": "CL4D: Contrastive Language-4D Pretraining for Vision-Language Reasoning in Dynamic Scenes",
+   "summary": "4D understanding and reasoning is a fundamental capability for embodied",
+   "arxiv_url": "https://arxiv.org/abs/2608.18734",
+   "pdf_url": "https://arxiv.org/pdf/2608.18734",
+   "authors": "Kumal Hewagamage, Isuranga Senavirathne, Sasika Amarasinghe, Hasitha Gallella, Dulanga Weerakoon, Vigneshwaran Subbaraju, Ranga Rodrigo",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.18671",
+   "title": "Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI",
+   "summary": "Egocentric video captures activities from the wearer's perspective, providing a direct view of human attention, hand--object interaction, and goal-directed behavior. This perspective is increasingly important for wearable intelligence, assistive systems, human--robot interaction, and embodied",
+   "arxiv_url": "https://arxiv.org/abs/2608.18671",
+   "pdf_url": "https://arxiv.org/pdf/2608.18671",
+   "authors": "Mohammad Zamani, Fatemeh Ziaeetabar",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.15605",
+   "title": "AlloEgo-VLM: Disambiguating Allocentric and Egocentric Reference Frames in Vision-Language Models",
+   "summary": "This study investigates the challenge of ambiguity faced by Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2608.15605",
+   "pdf_url": "https://arxiv.org/pdf/2608.15605",
+   "authors": "Kuan-Lin Chen, Tzu-Ti Wei, Chao-Chi Liao, Yu-Chee Tseng, Jen-Jee Chen",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.12122",
+   "title": "HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing",
+   "summary": "Robotic manipulation with dexterous hands is a cornerstone of Embodied",
+   "arxiv_url": "https://arxiv.org/abs/2608.12122",
+   "pdf_url": "https://arxiv.org/pdf/2608.12122",
+   "authors": "Zhenjie Yang, Xingyu Jiao, Guopeng Zhong, Shuzhe Yang, Shi Che, Chao Wu, Chenyu Jiang, Dongjie Zhang, Yideng Zhang, Zheng Zhang, Muyun Jiang, Haisheng Su, Shuang Jin, Donghang Zhang, Chao Yang, Li Chen, Hongyang Li, Zuxuan Wu, Yu-Gang Jiang, Xiaosong Jia, Junchi Yan",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.11692",
+   "title": "HUGIN: Enhancing Vision-Language Planning for Autonomous Logistics Sorting",
+   "summary": "Autonomous logistics sorting systems (ALSS) are an important industrial application of embodied",
+   "arxiv_url": "https://arxiv.org/abs/2608.11692",
+   "pdf_url": "https://arxiv.org/pdf/2608.11692",
+   "authors": "Xikai Sun, Cangtian Zhou, Kebin Liu, Ke Ma, Xu Wang, Zaishu Chen, Haotian Wang, Li Liu, Yunhao Liu",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.10864",
+   "title": "Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models",
+   "summary": "Vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2608.10864",
+   "pdf_url": "https://arxiv.org/pdf/2608.10864",
+   "authors": "Kiet T. Nguyen, Hanbo Shim, Jinwoo Kim, Seunghoon Hong",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2608.08491",
+   "title": "TrustRoboReward: Preference-Ordered Isotonic Score Editing for Multi-Paradigm Robot Reward Models",
+   "summary": "Reward models are a bottleneck for reinforcement learning in embodied",
+   "arxiv_url": "https://arxiv.org/abs/2608.08491",
+   "pdf_url": "https://arxiv.org/pdf/2608.08491",
+   "authors": "Yidong Wang, Yan Zhan, Ziteng Feng, Zhenyu Cui, Ziyi Zhou, Renzhao Liang, Jiaxuan Zhu, Zilei Yang, Yiran Zhao, Zhongkuan Mao, Bo Jia, Hanchu Ni, Chenggang Xie, Biao Liu, Yi Zhang, Yong Dai, Xiaozhu Ju, Wei Ye, Shikun Zhang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2607.28442",
+   "title": "ViewMind3D: Modular View-Aware Inference for Training-Free 3D-QA",
+   "summary": "Recent advances in large language models (LLMs) and vision-language models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2607.28442",
+   "pdf_url": "https://arxiv.org/pdf/2607.28442",
+   "authors": "Ping-Kun Chiang, Kun-Ru Wu, Po-han Li, Sandeep Chinchali, Ufuk Topcu, Yu-Chee Tseng",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2607.22355",
+   "title": "SiPhy: Single-Image Physical Property Reasoning",
+   "summary": "Inferring physical properties such as mass, stiffness, and elasticity from a single image is essential for simulation and embodied",
+   "arxiv_url": "https://arxiv.org/abs/2607.22355",
+   "pdf_url": "https://arxiv.org/pdf/2607.22355",
+   "authors": "Hoang Le, Joonwoo Kwon, Elkhan Ismayilzada, Yufei Zhang, Zijun Cui",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2607.10269",
+   "title": "Devil in the Lens: Analyzing and Defending Physical Prompt Injection Against Vision-Language Models on Wearable Devices",
+   "summary": "Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2607.10269",
+   "pdf_url": "https://arxiv.org/pdf/2607.10269",
+   "authors": "Yaxin Li, Hao Wang, Yanda Shao, Shuhao Zhang, Yan Long",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2607.09520",
+   "title": "Seeing is Free, Speaking is Not: Uncovering the True Energy Bottleneck in Edge VLM Inference",
+   "summary": "Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2607.09520",
+   "pdf_url": "https://arxiv.org/pdf/2607.09520",
+   "authors": "Junfei Zhan, Haoxun Shen, Mingang Guo, Zixuan Huang, Tengjiao He",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2607.02497",
+   "title": "Seek to Segment: Active Perception for Panoramic Referring Segmentation",
+   "summary": "Existing referring segmentation models passively process static images captured from fixed perspectives, limiting their applicability in Embodied",
+   "arxiv_url": "https://arxiv.org/abs/2607.02497",
+   "pdf_url": "https://arxiv.org/pdf/2607.02497",
+   "authors": "Song Tang, Shuming Hu, Xincheng Shuai, Henghui Ding, Yu-Gang Jiang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.28215",
+   "title": "HAT-4D: Lifting Monocular Video for 4D Multi-Object Interactions via Human-Agent Collaboration",
+   "summary": "Extracting dynamic 4D object interactions from massive, in-the-wild monocular videos offers a highly efficient data collection pathway for scaling Embodied",
+   "arxiv_url": "https://arxiv.org/abs/2606.28215",
+   "pdf_url": "https://arxiv.org/pdf/2606.28215",
+   "authors": "Jiaxin Li, Yuxiang Wu, Zhenkai Zhang, Xinrui Shi, Haoyuan Wang, Yichen Zhao, Su Linxiang, Chenyang Yu, Mingyu Zhang, Yifan Ding, Boran Wen, Li Zhang, Ruiyang Liu, Yong-Lu Li",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.19598",
+   "title": "Fail-RAG : A Retrieval Augmented Generation Informed Framework for Robot Failure Identification",
+   "summary": "Industry automation is witnessing an evolution in robotics driven by both technological breakthroughs and societal changes: progress towards generalist robots, embodied",
+   "arxiv_url": "https://arxiv.org/abs/2606.19598",
+   "pdf_url": "https://arxiv.org/pdf/2606.19598",
+   "authors": "Ameya Salvi, Jie Hu",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.19253",
+   "title": "OneCanvas: 3D Scene Understanding via Panoramic Reprojection",
+   "summary": "Existing approaches to 3D scene understanding in Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2606.19253",
+   "pdf_url": "https://arxiv.org/pdf/2606.19253",
+   "authors": "Bartłomiej Baranowski, Dave Zhenyu Chen, Matthias Nießner",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.15898",
+   "title": "VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI",
+   "summary": "Spiking neural networks (SNNs) are brain-inspired, event-driven models that compute with sparse spikes, which enables highly efficient visual perception in resource-constrained embodied",
+   "arxiv_url": "https://arxiv.org/abs/2606.15898",
+   "pdf_url": "https://arxiv.org/pdf/2606.15898",
+   "authors": "Zinan Liu, Eric Zheng, Soumyaratna Debnath, Hao Shi, Ling Xiao, Lin Wang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.13458",
+   "title": "From Traditional Automation to Embodied Wireless Intelligence: Vision-Language-Action Empowered Physics-Aware Communication Networks",
+   "summary": "Wireless network automation has progressed from rule-based self-organising networks (SON) to data-driven optimisation, yet existing systems remain fundamentally disembodied. They act on performance indicators without perceiving the physical environment that governs radio propagation. We propose the embodied",
+   "arxiv_url": "https://arxiv.org/abs/2606.13458",
+   "pdf_url": "https://arxiv.org/pdf/2606.13458",
+   "authors": "Genze Jiang, Kezhi Wang, Xiaomin Chen, Yizhou Huang",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.09428",
+   "title": "Guide Me Out: A Framework to Benchmark VLM Operators Communication in Crisis Scenarios",
+   "summary": "Effective crisis response requires spatially grounded communication that bridges linguistic guidance of civilians with the physical environment, accounting for structural bottlenecks, evolving threats, and agent-specific contexts. Yet, current NLP research in crisis communication remains mainly limited to static, text-only classification settings, overlooking the critical communicative role of AI",
+   "arxiv_url": "https://arxiv.org/abs/2606.09428",
+   "pdf_url": "https://arxiv.org/pdf/2606.09428",
+   "authors": "Giacomo Gonella, Stefano Menini, Marco Guerini",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.06390",
+   "title": "HomeWorld: A Unified Floorplan-to-Furnished Framework for Generating Controllable, Densely Interactive Whole-Home Scenes",
+   "summary": "Indoor scene generation is crucial for robot simulation and modern interior design. However, complex layouts together with scarce 3D scene data make learning-based generation challenging. Existing methods often rely on hand-crafted rules or focus on isolated sub-tasks (e.g., floorplan synthesis or single-room furnishing), producing whole-home scenes that lack global coherence, realism, and simulation readiness. To mitigate these limitations, we propose a unified hierarchical framework that decomposes indoor scene synthesis into controllable stages. First, we curate a large-scale dataset of 300K real residential floorplans to train a large language model for whole-home floorplan generation. With detailed descriptions and a K-D tree-based representation, our method enables fine-grained, controllable whole-home floorplan generation. Building upon the generated whole-home floorplan, we leverage image generation models to draft furniture layouts from multi-level roaming viewpoints, and then generate the layouts of small manipulable objects on different supporting surfaces (e.g., cabinets, desks, and dining tables) for embodied",
+   "arxiv_url": "https://arxiv.org/abs/2606.06390",
+   "pdf_url": "https://arxiv.org/pdf/2606.06390",
+   "authors": "Wenbo Li, Xiaoliang Ju, Zipeng Qin, Rongyao Fang, Hongsheng Li",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.04773",
+   "title": "NextMotionQA: Benchmarking and Judging Human Motion Understanding with Vision-Language Models",
+   "summary": "Reliable evaluation of human motion understanding is fundamental to advancing embodied",
+   "arxiv_url": "https://arxiv.org/abs/2606.04773",
+   "pdf_url": "https://arxiv.org/pdf/2606.04773",
+   "authors": "Yong Cao, Chuqiao Li, Xianghui Xie, Gerard Pons-Moll, Andreas Geiger",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.04046",
+   "title": "Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation",
+   "summary": "In embodied",
+   "arxiv_url": "https://arxiv.org/abs/2606.04046",
+   "pdf_url": "https://arxiv.org/pdf/2606.04046",
+   "authors": "Boyuan Xiao, Bohong Chen, Yumeng Li, Ji Feng, Yao-Xiang Ding, Kun Zhou",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.02742",
+   "title": "Consistent Yet Wrong: Evidence Insensitivity in Spatial Vision-Language Models",
+   "summary": "Spatial reasoning is fundamental to robotics, autonomy, and embodied",
+   "arxiv_url": "https://arxiv.org/abs/2606.02742",
+   "pdf_url": "https://arxiv.org/pdf/2606.02742",
+   "authors": "S Divakar Bhat, Toshihiko Yamasaki",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2606.00828",
+   "title": "RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes",
+   "summary": "Vision-Language Models (VLMs",
+   "arxiv_url": "https://arxiv.org/abs/2606.00828",
+   "pdf_url": "https://arxiv.org/pdf/2606.00828",
+   "authors": "Leyi Wu, Yifan Zhao, Jinjie Zhang, Suzeyu Chen, Wosong Chen, Zhifei Chen, Tianshuo Xu, Qingchun He, Hongxin Hu, Haojian Huang, Yangkai Wei, Wenqian Li, Yinchuan Li, Ying-Cong Chen",
+   "submitted": "",
+   "queries": [
+    "embodied AI VLM"
+   ]
+  },
+  {
+   "id": "2612.02267",
+   "title": "VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image",
+   "summary": "3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.02267",
+   "pdf_url": "https://arxiv.org/pdf/2612.02267",
+   "authors": "Boyu Wei, Chuanzhi Xu, Xuanhua Yin, Yiyang Li",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01678",
+   "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+   "summary": "Whole-body humanoid loco-manipulation is crucial and challenging for general-purpose embodied intelligence, requiring the integration of locomotion, dexterous manipulation, and adaptive posture control. However, existing datasets and benchmarks offer limited coverage of these coordinated behaviors or narrow task suites, hindering systematic assessment of humanoid capabilities. We introduce LocoMan, a large-scale dataset and benchmark comprising 121 tasks across six capability categories, emphasizing active lower-body engagement, coordinated manipulation, and long-horizon execution. With immersive whole-body teleoperation, we collect 14,510 human demonstration trajectories involving 301 objects and totaling 42.37 hours of motion. LocoMan is further enriched with diverse visual observations through hybrid rendering across 384 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01678",
+   "pdf_url": "https://arxiv.org/pdf/2612.01678",
+   "authors": "Tengjie Zhu, Guanzhu Ren, Tianshuo Yang, Fulong Liu, Yuyao Zhu, Jiancong Ma, Jiacheng Yang, Guanyu Cai, Quanbao Lin, Zhongshan Liu, Ru Ying, Ping Luo, Xiaokang Yang, Liang Xu, Yichao Yan, Yao Mu",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01495",
+   "title": "PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes",
+   "summary": "Online 3D maps capture the geometry of a scene and answer language queries about its objects, but they do not tell how the objects respond when pushed or pressed. Existing estimators of physical parameters work offline on one finished object at a time and from appearance alone. We present PhysMap, an online Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01495",
+   "pdf_url": "https://arxiv.org/pdf/2612.01495",
+   "authors": "Sibaek Lee, Seongbo Ha, Minchul Kang, Kyeongsu Kang, Hyeonwoo Yu",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01444",
+   "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
+   "summary": "Gyrokinetic simulations model the plasma turbulence governing heat transport in magnetically confined fusion devices. Due to their 5D nature, these simulations are computationally expensive and produce massive data volumes, with a single run producing tens of terabytes of data. This makes directly storing intermediate timesteps impractical and motivates the use of (lossy) compression. Recent neural compression approaches achieve favorable rate-distortion trade-offs by augmenting reconstruction objectives with physics-informed losses that preserve derived quantities such as the electrostatic potential and heat flux. However, neural network based representations can be difficult to optimize and refine when additional constraints are imposed. We introduce GyroSplat, a compression method for gyrokinetic fields inspired by Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01444",
+   "pdf_url": "https://arxiv.org/pdf/2612.01444",
+   "authors": "Gerald Gutenbrunner, Andreas Radler, Gianluca Galletti, William Hornsby, Lorenzo Zanisi, Naomi Carey, Edoardo Critelli, Stanislas Pamela, Johannes Brandstetter, Fabian Paischer",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01380",
+   "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+   "summary": "Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously observed objects. Existing methods based on 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01380",
+   "pdf_url": "https://arxiv.org/pdf/2612.01380",
+   "authors": "Jaeyoon Lee, Hojoon Jung, Woohyeon Kim, Jihyong Oh, Jongwon Choi",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01372",
+   "title": "Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images",
+   "summary": "Leading edge erosion of wind turbine blades reduces energy production and blade lifetime, a growing issue with larger blades. Effective monitoring is crucial to tracking erosion and controlling maintenance costs. This paper presents an image-based 3D reconstruction method for the leading edges, targeting challenges like textureless surfaces, background motion, and limited image overlap that cause existing methods to fail. Leveraging monocular depth estimation with dense image matching within a sparse reconstruction framework enables superior accuracy and robustness compared to commercial and open-source sparse 3D reconstruction software, achieving a reduction of at least 38% in reprojection error in the conducted experiments. Furthermore, this paper proposes a loss term for Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01372",
+   "pdf_url": "https://arxiv.org/pdf/2612.01372",
+   "authors": "Jonathan Sterckx, Michiel Vlaminck, Koenraad De Bauw, Hiep Luong",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01364",
+   "title": "PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments",
+   "summary": "Recent 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01364",
+   "pdf_url": "https://arxiv.org/pdf/2612.01364",
+   "authors": "Fan Guo, Yuhang Lin, Xingyu Zeng, Xinzhu Ma",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01342",
+   "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation",
+   "summary": "World action models (WAMs) provide a promising learning paradigm for robotic manipulation by jointly modeling future observations and robot actions. However, most existing methods operate in 2D image spaces, making it difficult to explicitly capture spatial scene dynamics, maintain cross-view geometric consistency, and effectively align visual observations with robot actions. To address this, we propose GSWAM, a world action model based on 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01342",
+   "pdf_url": "https://arxiv.org/pdf/2612.01342",
+   "authors": "Chengzhi Zhao, Hongbo Duan, Yueyang Weng, Xiaopeng Zhang, Yongjin Mu, Bin Qian, Yanjie Li",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting",
+    "spatial intelligence 3D",
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01299",
+   "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+   "summary": "Feed-forward 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01299",
+   "pdf_url": "https://arxiv.org/pdf/2612.01299",
+   "authors": "Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01184",
+   "title": "PGGR-Splat: Differentiable Polarization Guidance for Feed-Forward Gaussian Geometry Refinement",
+   "summary": "Feed-forward Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01184",
+   "pdf_url": "https://arxiv.org/pdf/2612.01184",
+   "authors": "Rongjia Yu, Tong Jia, Yizhe Liu, Kunyang Wu",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.01170",
+   "title": "USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting",
+   "summary": "Visual localization should estimate both camera pose and its uncertainty to enable principled fusion in Bayesian state estimators. Recent semantic 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.01170",
+   "pdf_url": "https://arxiv.org/pdf/2612.01170",
+   "authors": "Thanh Nguyen Canh, Xiem HoangVan, Nak Young Chong",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.00762",
+   "title": "TweenGS: Supervising 4D Gaussians Between Captured Frames",
+   "summary": "4D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.00762",
+   "pdf_url": "https://arxiv.org/pdf/2612.00762",
+   "authors": "Jingong Chen, Qingwen Zhang, Sanghyeon Jun, Yunhao Cheng, Chulwoo Pack, Kyle Gao, Kwanghee Won",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.00753",
+   "title": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
+   "summary": "Novel view synthesis methods such as 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.00753",
+   "pdf_url": "https://arxiv.org/pdf/2612.00753",
+   "authors": "Wesley Khademi, Li Fuxin",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.00484",
+   "title": "Order Sensitivity in Multiview Diffusion Models for Set-Novel View Synthesis",
+   "summary": "From a few photographs of a scene, generative models can now render views from unobserved viewpoints. In set novel-view synthesis, the input views have no natural order, and the output should, in principle, not depend on the order in which they are presented. Yet the models most widely used for the task process their input views as a sequence. We show that the ordering of the input views and target poses in the model's context alone changes visual fidelity by as much as the differences reported between competing methods. Across different architectures evaluated under a single protocol, this sensitivity appears in models that anchor their camera-pose representation to a designated reference view, and is largely absent in models that do not. Unlike the model or the training dataset, the ordering is a choice available at inference time. A training-free reordering, computed from the camera poses alone, improves the fidelity of the rendered views, and the improvement persists when the views are distilled into a 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.00484",
+   "pdf_url": "https://arxiv.org/pdf/2612.00484",
+   "authors": "Akash Malhotra, Nacéra Seghouani, Christophe Blaya",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.00210",
+   "title": "TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks",
+   "summary": "Rendering dynamic scenes from monocular video has attracted growing interest, driven by applications in AR/VR, egocentric perception, and embodied AI. The task is challenging, as it requires jointly recovering accurate geometry, motion, and appearance from a single moving viewpoint. Recently, pretrained foundation models for tracking and reconstruction have made remarkable progress on the first two, providing robust 3D geometry and dense correspondences across diverse environments. However, their outputs are point clouds, which lack the representation needed to render high-quality video. We present TracksTo4DGS, an architecture that closes this gap by decoupling scene geometry and motion from appearance. Rather than learning temporal dynamics from scratch through an ambiguous rendering loss, TracksTo4DGS leverages frozen foundation models to explicitly define the 3D trajectory of each Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2612.00210",
+   "pdf_url": "https://arxiv.org/pdf/2612.00210",
+   "authors": "Leo Segre, Yoad Tewel, Gal Chechik, Yuval Atzmon, Yoni Kasten",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.41893",
+   "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+   "summary": "Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.41893",
+   "pdf_url": "https://arxiv.org/pdf/2611.41893",
+   "authors": "Guy Levy, Dana Cohen-Bar, Dor Verbin, Or Patashnik, Daniel Cohen-Or",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.41729",
+   "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+   "summary": "Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given historical egocentric observations and a language instruction, its code front end synthesizes and visually refines a scene program against observed views before planning a collision-free path toward the instructed target. This code front end drives two interchangeable back ends: frozen video generators guided by structural proxies and 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.41729",
+   "pdf_url": "https://arxiv.org/pdf/2611.41729",
+   "authors": "Hongjin Chen, Liangwei Qin, Shaojie Ren, Weicheng Feng, Jingwen Sun, Zezhi Liu, Liang Xu, Tonghua Su, Chen Gao, Yong Li, Zhibo Chen",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting",
+    "spatial intelligence 3D",
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41353",
+   "title": "Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times",
+   "summary": "Dynamic Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.41353",
+   "pdf_url": "https://arxiv.org/pdf/2611.41353",
+   "authors": "Chamuditha Jayanga Galappaththige, Peter Stehr, Thomas Gottwald, Edgar Heinert, Niko Suenderhauf, Matthias Rottmann, Dimity Miller",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.40836",
+   "title": "MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes",
+   "summary": "Physical adversarial attacks against person detectors raise safety concerns for autonomous driving. Existing patch attacks often attach patches on 2D pedestrian images or optimize textures on 3D pedestrian models with fixed poses. However, these approaches struggle to model pedestrian motion and occlusion during optimization, which limit attack effectiveness in dynamic real-world environments. To address this, we propose MotionPatch, a motion-aware adversarial patch framework that incorporates pedestrian motion modeling into patch optimization to improve attack effectiveness in the physical world. Specifically, we reconstruct real driving scenes from RGB images and LiDAR point clouds using 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.40836",
+   "pdf_url": "https://arxiv.org/pdf/2611.40836",
+   "authors": "Jinlei Wang, Jiahuan Long, Jiacheng Hou, Yuanhao Huang, Mingkai Sun, Ming Wang, Yang Yang, Wei Peng, Xu Liu, Chengyin Hu, Tingsong Jiang, Hongbo Chen, Wen Yao",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.40706",
+   "title": "Short Paper: Rendering the Field, Obeying the Physics: Scene-Aware 3D Gaussian Splatting for Wireless Radiation Fields",
+   "summary": "Reconstructing wireless radiation fields is a core capability for many sensing and communication systems. Recent neural-field and Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.40706",
+   "pdf_url": "https://arxiv.org/pdf/2611.40706",
+   "authors": "Jingzhou Shen, Xuyu Wang",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.40699",
+   "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+   "summary": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.40699",
+   "pdf_url": "https://arxiv.org/pdf/2611.40699",
+   "authors": "Guanzhou Lan, Xukun Qin, Pingrui Zhang, Yuqi Yang, Zhigang Wang, Bin Zhao",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.40615",
+   "title": "CASSI-GS: Explicit Gaussian Splatting for Unsupervised Spectral Snapshot Compressive Imaging",
+   "summary": "Coded aperture snapshot spectral imaging (CASSI) captures a 3D spatial-spectral cube in a single compressed 2D measurement, from which the cube must be reconstructed. Many unsupervised methods rely on deep networks, whose implicit priors are difficult to interpret. We investigate how Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.40615",
+   "pdf_url": "https://arxiv.org/pdf/2611.40615",
+   "authors": "Yutaro Iwamoto, Xian-Hua Han",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.40342",
+   "title": "Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction",
+   "summary": "3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.40342",
+   "pdf_url": "https://arxiv.org/pdf/2611.40342",
+   "authors": "Miguel Lemus, Yohan Poirier-Ginter, Jean-François Lalonde",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.40152",
+   "title": "Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting",
+   "summary": "2D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.40152",
+   "pdf_url": "https://arxiv.org/pdf/2611.40152",
+   "authors": "Huibin Li, Chul Min Yeum",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.39885",
+   "title": "PCGS: Photometrically constrained Gaussian splatting for sparse-view asteroid shape reconstruction",
+   "summary": "Global asteroid shape models are needed within days of spacecraft arrival from only a few dozen images. Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.39885",
+   "pdf_url": "https://arxiv.org/pdf/2611.39885",
+   "authors": "Xin-Yu Xiao, Fei He, Wei Lin",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.39801",
+   "title": "JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam",
+   "summary": "Editing a captured object's translucency requires modeling how light travels inside it. Relightable Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.39801",
+   "pdf_url": "https://arxiv.org/pdf/2611.39801",
+   "authors": "Guillermo Figueroa-Araneda, Hector Andrade-Loarca, Shrisudhan Govindarajan, Manny Ko, Andrea Tagliasacchi, Daniel Cremers",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.39665",
+   "title": "TwinScape-GS: Virtual Flyovers for City-Scale Surface Reconstruction",
+   "summary": "Recent Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.39665",
+   "pdf_url": "https://arxiv.org/pdf/2611.39665",
+   "authors": "Tengkai Wang, Daochang Liu, Saeed Anwar, Ajmal Saeed Mian",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.39362",
+   "title": "PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations",
+   "summary": "Fast and scalable 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.39362",
+   "pdf_url": "https://arxiv.org/pdf/2611.39362",
+   "authors": "Seokhyun Youn, Weeyoung Kwon, Junho Kim, Jihyong Oh",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.39267",
+   "title": "AoGS: A Freshness Metric for Wireless View Scheduling in Dynamic 3D Gaussian Splatting",
+   "summary": "Maintaining rendering fidelity in dynamic 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.39267",
+   "pdf_url": "https://arxiv.org/pdf/2611.39267",
+   "authors": "Xu Yang, Branka Vucetic, Yonghui Li",
+   "submitted": "to IEEE for possible publication",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.39215",
+   "title": "ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation",
+   "summary": "3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.39215",
+   "pdf_url": "https://arxiv.org/pdf/2611.39215",
+   "authors": "Jingxing Li, Yongjae Lee, Abhay Kumar Yadav, Rama Chellappa, Deliang Fan",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.39071",
+   "title": "DriveWild3R: Feedforward Transient Removal and Compact Reconstruction of Multi-Traversal Driving Data",
+   "summary": "Multi-traversal drives observe the same road block under changing traffic and lighting, offering more observations from various viewpoints compared to single-traversal data. Existing feedforward 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.39071",
+   "pdf_url": "https://arxiv.org/pdf/2611.39071",
+   "authors": "Finn Köhler, Chensheng Peng, Jerry Shang, Aaditya Agnihotri, Thomas Monninger, Quentin Herau, Masayoshi Tomizuka, Wei Zhan",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.39035",
+   "title": "Reconstructing High-Fidelity 3D Part Assemblies via Gaussian Splatting",
+   "summary": "3D part assembly aims to arrange and connect individual components into functional objects by determining their spatial configurations and assembly relationships. However, existing methods primarily focus on geometric reasoning and assembly feasibility. They often rely on predefined CAD models or point clouds and do not directly target high-fidelity 3D assembly reconstruction for immersive visualization and interactive applications. In this paper, we propose AssemblyGS, the first framework for reconstructing high-fidelity 3D part assemblies from assembly demonstration videos using 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.39035",
+   "pdf_url": "https://arxiv.org/pdf/2611.39035",
+   "authors": "Wenhao Li, Zixuan Chen, Jianhuang Lai, Xiaohua Xie",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.38785",
+   "title": "Rethinking 3DGS for Degraded Inputs in the Era of Foundation Models",
+   "summary": "3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.38785",
+   "pdf_url": "https://arxiv.org/pdf/2611.38785",
+   "authors": "Xingyu Meng, Fei Yu, Minyi Liu, Haisen Zhao, Qiong Zeng, Wenzheng Chen",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.38675",
+   "title": "Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians",
+   "summary": "The ability to realistically simulate pedestrians in diverse driving scenarios is key to evaluating the reliability of autonomous driving systems at scale. While recent advances in 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.38675",
+   "pdf_url": "https://arxiv.org/pdf/2611.38675",
+   "authors": "Mahan Rafidashti, Maryam Fatemi, Lars Hammarstrand",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.38587",
+   "title": "Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting",
+   "summary": "Radio-frequency (RF) relighting aims to predict received angular power spectra for unseen transmitter positions. Existing methods often adapt optical rendering frameworks, whose models approximate surface scattering as local specular reflections, thereby neglecting wave effects at RF frequencies. Moreover, fixed base-station deployments often restrict training data to a single transmitter position under a point-source assumption, limiting generalization to unseen incident directions. To address these challenges, we introduce wireless relightable Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.38587",
+   "pdf_url": "https://arxiv.org/pdf/2611.38587",
+   "authors": "Hailiang Lu, Hongyu Mu, Wei Xu, Jie Liu, Yao Yao, Xun Cao, Jianhua Zhang",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.38391",
+   "title": "SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting",
+   "summary": "We propose a memory-efficient optimizer for training 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.38391",
+   "pdf_url": "https://arxiv.org/pdf/2611.38391",
+   "authors": "Rahul Goel, Ahmed H. Mahmoud, Jonathan Ragan-Kelley, Frédo Durand",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.37956",
+   "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+   "summary": "Dynamic scene reconstruction methods based on 4D Gaussians",
+   "arxiv_url": "https://arxiv.org/abs/2611.37956",
+   "pdf_url": "https://arxiv.org/pdf/2611.37956",
+   "authors": "Florian Hahlbohm, Linus Franke, Vladislav Golyanik, Martin Eisemann, Marcus Magnor",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.37898",
+   "title": "AnyStitch: Generative Large Parallax Image Stitching",
+   "summary": "Wide field-of-view panorama stitching is important for computational photography and immersive visual applications, but often faces some challenges like severe geometric disparities. The typical \"warp-and-blend\" stitching technique only works with limited parallax and fails on large-parallax scenes, due to its inherent restriction to 2D geometric transformations that cannot resolve underlying 3D structures. To break this limitation, we present AnyStitch, a generative framework that can merge multiple reference images with large parallax into a seamless panorama. Unlike previous methods, we formulate the stitching problem as a reference-based image generation process, which naturally avoids stitching artifacts. Specifically, we propose a Hierarchical Projected Rotary Positional Encoding (HPRoPE) based on a 3D feed-forward model to establish accurate geometric relationships between the inputs and the panoramic canvas while preserving fidelity. Given that the resolution of the generated image varies with the number of inputs, we design a spatial autoregressive generation strategy to generate visually coherent panoramas at flexible resolutions. Finally, to enable the supervised fine-tuning of the proposed model, we construct a paired dataset utilizing 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.37898",
+   "pdf_url": "https://arxiv.org/pdf/2611.37898",
+   "authors": "Zixuan Chen, Lingen Li, Junhao Zhuang, Ruikang Li, Tianfan Xue",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.37444",
+   "title": "Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM",
+   "summary": "Redundant keyframes can increase storage consumption and optimization overhead in Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.37444",
+   "pdf_url": "https://arxiv.org/pdf/2611.37444",
+   "authors": "Phuc Nguyen Xuan, Xiem HoangVan, Huu-Hung Nguyen",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.37387",
+   "title": "TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents",
+   "summary": "Diffusion models have achieved remarkable success in image, video, and 3D content creation. However, extending these successes to native 4D model generation remains challenging due to the intricate coupling between temporal geometry and appearance dynamics. Existing approaches typically generate 4D content by synthesizing videos from novel viewpoints, yet they often suffer from poor spatio-temporal consistency across views and time. To address these limitations, we introduce TESLA, a novel feedforward approach for generating native 4D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.37387",
+   "pdf_url": "https://arxiv.org/pdf/2611.37387",
+   "authors": "Weiqi Zhang, Junsheng Zhou, Juntong Fang, Kanle Shi, Shenkun Xu, Yu-Shen Liu",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.37087",
+   "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+   "summary": "Human novel view synthesis places coupled demands on geometric fidelity, cross-view consistency, and rendering efficiency. Feed-forward Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.37087",
+   "pdf_url": "https://arxiv.org/pdf/2611.37087",
+   "authors": "Shunyuan Zheng, Boyao Zhou, Chenyang Wang, Kunyi Xie, Jiajun Zhang, Boning Liu, Xin Sun",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.36978",
+   "title": "Hand2Robot: An End-user Friendly Demonstration Collection Framework to Facilitate Home Deployment of Imitation Learning",
+   "summary": "We present Hand2Robot (H2R), a pipeline that lets users demonstrate tasks with their own hands and converts egocentric RGB-D recordings into visuomotor policy training data. The key idea is to use how and when a person grasps an object to guide conversion to a parallel-jaw gripper. Six grasp-specific contact frames define the gripper's pose, while predicted manipulation phases select task-relevant motion and time grasp and release. Replaying the trajectories in Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.36978",
+   "pdf_url": "https://arxiv.org/pdf/2611.36978",
+   "authors": "Moniruzzaman Akash, Sujosh Nag, Sajay Arthanat, Momotaz Begum",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.36925",
+   "title": "When 3DGS Meets Narrow Baselines",
+   "summary": "3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.36925",
+   "pdf_url": "https://arxiv.org/pdf/2611.36925",
+   "authors": "Xiao Zhang, Yulun Guo, Junze Zhu, Yanlin Qian, Hua Wu, Yue Ma, Chen Guoyin",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.36334",
+   "title": "BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving",
+   "summary": "Closed-loop validation of autonomous driving requires surround-camera video streams that preserve 3D geometric coherence across overlapping views, remain visually stable over multi-minute rollouts, respond faithfully to counterfactual maneuvers, and run at real-time sensor rates. We present BoschDreams-7V, a controllable seven-camera world model that decouples physical state evolution from neural sensor synthesis. An explicit 3D simulator advances traffic dynamics and projects HDMap vectors and oriented 3D bounding boxes into each calibrated camera. This lets a 28-block causal Diffusion Transformer focus on photorealistic rendering over a sparse 7-edge (14-directed-edge) physical rig adjacency graph. A four-stage curriculum progresses from a bidirectional surround teacher and a block-causal student through few-step self-forcing distillation to Antiphon Forcing. This final stage combines a Layout-Aware Kernel Score (LAK) with role-decoupled writer and denoiser low-rank adapters and decoder vector-Jacobian memory backpropagation to resolve inter-role gradient conflict. Paired with exact in-place rotary position rebasing and compiled FP8 kernels, BoschDreams-7V delivers two operating points on a 600-scene surround benchmark. In the real-time 480p 1-step tier, it streams seven cameras synchronously at 10.85 FPS per camera (exceeding the 10 Hz camera clock) with 80.19 seven-view FVD, 7.02 m ego-trajectory ADE, and 119.53 late-window FVD (-68.0% vs. Stage III). In the high-fidelity 720p 4-step tier, it achieves 84.35 seven-view FVD (99.67 late-window FVD), 4.90 m ADE, and 380.50 cross-view LoFTR matches. As a stochastic flow-bridge fixer, it improves degraded 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.36334",
+   "pdf_url": "https://arxiv.org/pdf/2611.36334",
+   "authors": "Chaokang Jiang, Yucai Bai, Peng Zhou, Frank Zhang",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.36220",
+   "title": "ARCH3D: Agentic Reconstruction of hierarCHical 3D building models",
+   "summary": "We introduce ARCH3D, a new method for generating hierarchical geometric 3D models of buildings from photographs using an AI agent. Our work is motivated by the increasing focus on recycling materials and repurposing rather than demolishing buildings. Both recycling and repurposing require semantically rich and geometrically accurate building models to assess the types and quantities of structural elements. Purely visual representations, such as those produced by Neural Radiance Fields (NeRFs) or 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.36220",
+   "pdf_url": "https://arxiv.org/pdf/2611.36220",
+   "authors": "Ruiqi Cui, Thor Vestergaard Christiansen, Morten R. Hannemose, Jan Karlshøj, J. Andreas Bærentzen",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.36186",
+   "title": "Edit2MeshGS: Bridging 3D Scene Editing and Mesh Reconstruction with 2D Gaussian Splatting",
+   "summary": "3D scene editing transforms source scenes into target scenes according to instructions. However, existing Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.36186",
+   "pdf_url": "https://arxiv.org/pdf/2611.36186",
+   "authors": "Bingzhi Fan, Wei Jing, Yaoteng Zhang, Zhitong Xiong, Qi Wang",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.36051",
+   "title": "GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation",
+   "summary": "Grounding ambiguous references such as ``bring me this one'' is challenging when similar objects are present and the target lies outside the robot's view. We present GazeSplat, a gaze--speech mobile manipulation framework that binds user gaze to persistent object instances in a shared metric 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.36051",
+   "pdf_url": "https://arxiv.org/pdf/2611.36051",
+   "authors": "Changyu Liu, Qijin Song, Jingya Wang, Weibang Bai",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.35989",
+   "title": "Chaos Gaussian Splatting: Polynomial Regression with Gaussian Splats for Chaotic Maps with Gradient Discontinuities",
+   "summary": "Polynomial regression forecasts noise-free, fully observed, low-dimensional chaotic systems almost to machine precision, but many one-step maps are not low-degree polynomials: maps with kinks, and flows observed through a single coordinate. We introduce chaos Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.35989",
+   "pdf_url": "https://arxiv.org/pdf/2611.35989",
+   "authors": "Daniel Ortiz Valete, Gonzalo Travieso, Odemir Martinez Bruno",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.35962",
+   "title": "Deep Dive into Identity and Cloth-Aware Modeling: Review of Techniques and Datasets for 2D-to-3D Human Reconstruction",
+   "summary": "3D human reconstruction from 2D images has become a growing field and has attracted re searchers from many disciplines. 3D reconstruction has wide applications in multimedia, gaming, medical, and education. Advances in facial landmark detection, pose estimation, and parametric mesh generation have improved 3D reconstruction. Achieving high performance and fidelity in 3D human reconstruction in the presence of occlusion requires advanced methods. These methods include 3D Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.35962",
+   "pdf_url": "https://arxiv.org/pdf/2611.35962",
+   "authors": "Gulraiz Khan, Kevin Pimbblet, Kenneth Y. Wertheim",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2611.35796",
+   "title": "Self-Calibrating Gaussian Splatting for Sparse-View Cone-Beam CT under Geometric Misalignment",
+   "summary": "Sparse-view cone-beam computed tomography (SV-CBCT) reconstruction is highly sensitive to acquisition geometry, yet real-world acquisitions often exhibit systematic geometric misalignment. Importantly, we observe that the effect of geometric misalignment in Gaussian",
+   "arxiv_url": "https://arxiv.org/abs/2611.35796",
+   "pdf_url": "https://arxiv.org/pdf/2611.35796",
+   "authors": "Genyuan Zhang, Xin Lin, Wenqi Huang, Zihao Wang, Fenglin Liu, Hongwei Bran Li",
+   "submitted": "",
+   "queries": [
+    "gaussian splatting"
+   ]
+  },
+  {
+   "id": "2612.02447",
+   "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+   "summary": "Multi-step spatial",
+   "arxiv_url": "https://arxiv.org/abs/2612.02447",
+   "pdf_url": "https://arxiv.org/pdf/2612.02447",
+   "authors": "Minkyeong Jeon, Seokju Cho, Eunju Yang, Donghwan Shin, Honggyu An, Seojeong Park, Wooseok Jang, Jaewoo Jung, Mungyeom Kim, Min-Hung Chen, Hyunjung Shim, Seungryong Kim",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2612.02428",
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial",
+   "arxiv_url": "https://arxiv.org/abs/2612.02428",
+   "pdf_url": "https://arxiv.org/pdf/2612.02428",
+   "authors": "Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng, Yue Su, Enjun Du, Shihong Huang, Yuzhe Chen, Jiarui Chen, Jiaxin Fang, Kexu Cheng, Hanqing Wang, Xiangnan Wu, Jingwen Wu, Haojing Chen, Ye Huang, Zhenhao Zhang , et al. (17 additional authors not shown)",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2612.00818",
+   "title": "Honey, I Shrunk the Video Model: Ultra-Low-Memory Perception with Tapped Feature Delays",
+   "summary": "Embedded vision systems such as AI glasses and micro-robotics require continuous multi-frame video understanding for robust state estimation and decision making. However, deploying temporal vision models on these devices is bottlenecked by extreme memory, power, and latency constraints. To address the strict memory envelopes (< 0.5MB) of such processing units, we introduce Tapped Feature Delays (TaFeDs), a novel architecture that enables single-frame input streaming models to integrate temporal context without the prohibitive activation memory overhead of standard 3D",
+   "arxiv_url": "https://arxiv.org/abs/2612.00818",
+   "pdf_url": "https://arxiv.org/pdf/2612.00818",
+   "authors": "Vignesh Sundaresha, Kevin Chan, Achin Kulshrestha, Lav R. Varshney",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2612.00260",
+   "title": "AuditMap: Self-Auditing Spatial Video Agents with Persistent Map",
+   "summary": "Vision-Language Model agents can query geometric tools, yet a plausible tool response may describe the wrong object when the agent supplies an incorrect input. Reusing such a measurement can propagate the error through subsequent reasoning and memory. To address this problem, we introduce AuditMap, an auditing method that checks 3D",
+   "arxiv_url": "https://arxiv.org/abs/2612.00260",
+   "pdf_url": "https://arxiv.org/pdf/2612.00260",
+   "authors": "Weixing Wang, Joya Chen, Zifeng Ding, Christoph Meinel, Kevin Qinghong Lin",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.41251",
+   "title": "CoAgent3D: Relation-Guided Cooperative Repair for Agentic 3D Scene Reconstruction",
+   "summary": "Reconstructing complete, editable 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.41251",
+   "pdf_url": "https://arxiv.org/pdf/2611.41251",
+   "authors": "Ziyang Huang, Kaiming Xu, Yizhao Han, Xuan yang, Xiaoxiao Long",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.39834",
+   "title": "Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation",
+   "summary": "Successful manipulation requires understanding scene geometry and anticipating how scene points will move during interaction. Action imitation supervises robot commands, but does not explicitly shape the vision-language-action (VLA) model's representations of these spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.39834",
+   "pdf_url": "https://arxiv.org/pdf/2611.39834",
+   "authors": "Lijun Guo, Haoyu Zhao, Xianda Guo, Chengwei Wu, Yetong Zeng, Chenglong Zhang, Qian Zhou, Zhongyu Li, Hua Zou",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.38564",
+   "title": "Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation",
+   "summary": "Aerial object-goal navigation (Aerial ObjectNav) requires an Unmanned Aerial Vehicle (UAV) to navigate to target objects in large-scale outdoor environments using only visual observations and high-level object descriptions, without detailed step-by-step instructions. Existing approaches rely on local observations or short-term history, lacking comprehensive scene understanding and effective spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.38564",
+   "pdf_url": "https://arxiv.org/pdf/2611.38564",
+   "authors": "Jiacong Zhou, Jiaxu Miao, Yourun Lin, Xianyun Wang, Jun Xiao, Jun Yu",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.38102",
+   "title": "TRITRANS: Spatial-Depth Transformer for 3D Computational Pathology",
+   "summary": "Three-dimensional (3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.38102",
+   "pdf_url": "https://arxiv.org/pdf/2611.38102",
+   "authors": "Jiali Hu, Jiawen Li, Yuxuan Chen, Yonghong He, Ximing Li",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.36464",
+   "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+   "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.36464",
+   "pdf_url": "https://arxiv.org/pdf/2611.36464",
+   "authors": "Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie, wang jingbo, Jiaming Wang, Hang Zhang, Fei Wang, Yuting Xu, Tianlin Zhang, Xu Hu, Xiuxian Li, Wei Zhang, Mingyang Yin, Jia Lu, Junran Peng, Zhaoxiang Zhang, Mu Xu, Jiaheng Liu",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.36206",
+   "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+   "summary": "Reliable 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.36206",
+   "pdf_url": "https://arxiv.org/pdf/2611.36206",
+   "authors": "Ruibing Wang, Congyue Zhou, Zhen Fang, Xinge Peng, Yongxuan Lv, Haodong Li, Guohui Zhang, Xiaoxiao Ma, Lin Chen, Jie Huang, Feng Zhao",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.35914",
+   "title": "Scene-aware Navigation with Spatial Memory",
+   "summary": "Memory is crucial for intelligent",
+   "arxiv_url": "https://arxiv.org/abs/2611.35914",
+   "pdf_url": "https://arxiv.org/pdf/2611.35914",
+   "authors": "Huanhang Hu, Xiao Li, Lingyuan Yang, Tong Wang, Tianlong Sun, Jie Ding, Bo Chen, Ge Mu, Zhenhang Guo, Yuzheng Liu, Jiawei Wang, Zixuan Wang, Zihan Wang, Shizhe Zang, Xing Zhu, Yujun Shen, Yangyan Li, Xinghe Li",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.35375",
+   "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+   "summary": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.35375",
+   "pdf_url": "https://arxiv.org/pdf/2611.35375",
+   "authors": "Shoubin Yu, Daeun Lee, Zun Wang, Han Lin, Yue Zhang, Mohit Bansal",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.35228",
+   "title": "CryoDINO: A generalizable 3D foundation model for cryo-electron tomography",
+   "summary": "Nanometre-resolution images acquired with cryogenic electron tomography (cryo-ET) provide unprecedented insights into sub-cellular architecture and the 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.35228",
+   "pdf_url": "https://arxiv.org/pdf/2611.35228",
+   "authors": "Ahmadreza Attarpour, Sumin Kim, Tony Xu, Charles Chen, Daphne Baron, Ching-Yuan Yu, Yeonwoo Seo, Baidu Li, Elnaz Khalili Samani, Mohammad T. Mazhab-Jafari, Maged Goubran, Barry Rubin, Jun Ma, Bo Wang",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.34952",
+   "title": "Closed-Loop Multi-Stage Construction for Intelligent Radio Maps",
+   "summary": "Intelligent",
+   "arxiv_url": "https://arxiv.org/abs/2611.34952",
+   "pdf_url": "https://arxiv.org/pdf/2611.34952",
+   "authors": "Chengxi Li, Wei Gong, Minghui Liwang, Li Li, Baoxian Zhang, Cheng Li, Jie Chen",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.34414",
+   "title": "SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling",
+   "summary": "Coding agents are increasingly capable of generating 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.34414",
+   "pdf_url": "https://arxiv.org/pdf/2611.34414",
+   "authors": "Shuyuan Zhang, Changjian Li",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.34079",
+   "title": "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation",
+   "summary": "Generating coherent and explorable 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.34079",
+   "pdf_url": "https://arxiv.org/pdf/2611.34079",
+   "authors": "Weilong Yan, Jingyu Hu, Hongli Xu, Yifan Zhan, Beibei Lin, Anbang Wang, Qinqian Lei, Jingwei Huang, Robby T. Tan",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.33985",
+   "title": "MolGPAO: Molecular Generative Pre-trained Autoregressive Octrees with Seamless Speculative Decoding",
+   "summary": "Autoregressive generation over adaptive three-dimensional octrees offers an intrinsic $\\mathcal{O}(N \\log N)$ spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.33985",
+   "pdf_url": "https://arxiv.org/pdf/2611.33985",
+   "authors": "Shangqian Chen, Guojiang Zhao, Zheng Cheng, Jiankun Wang, Hongshuai Wang, Zhifeng Gao, Linfeng Zhang",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.33591",
+   "title": "VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors",
+   "summary": "Long-horizon video generation is key to interactive world modeling, physical intelligence",
+   "arxiv_url": "https://arxiv.org/abs/2611.33591",
+   "pdf_url": "https://arxiv.org/pdf/2611.33591",
+   "authors": "Ying Jiang, Donglai Xiang, Anita Hu, Masha Shugrina",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.33145",
+   "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+   "summary": "Embodied Spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.33145",
+   "pdf_url": "https://arxiv.org/pdf/2611.33145",
+   "authors": "Zehan Zheng, Yanyuan Chen, Deming Li, Yutao Tang, Jianwen Xie, Alan Yuille, Jieneng Chen, Cheng Peng",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.32493",
+   "title": "CoFiNav: VLM-Guided Coarse-to-Fine Semantic Navigation for Open-Ended Last-Mile UAV Delivery",
+   "summary": "Unmanned aerial vehicle (UAV) delivery is an important application of the low-altitude economy, enhancing the flexibility and accessibility of last-mile logistics. Existing UAV delivery methods generally rely on precise terminal coordinates, predefined terminal specifications, or task-specific localization procedures, limiting the scope and flexibility of delivery. As UAV logistics becomes more intelligent",
+   "arxiv_url": "https://arxiv.org/abs/2611.32493",
+   "pdf_url": "https://arxiv.org/pdf/2611.32493",
+   "authors": "Xuanpu Wang, Shun Hu, Bing Li, Rongqing Zhang",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.32344",
+   "title": "DiCT: Teaching X-ray Vision-Language Models to Reason via Imagining CT",
+   "summary": "Diagnosing with X-rays often requires reasoning about the 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.32344",
+   "pdf_url": "https://arxiv.org/pdf/2611.32344",
+   "authors": "Zhenghao Lu, Xiaotian Zhang, Songtao Jiang, Yiqun Lin, Siming Fu, Hualiang Wang, Zuozhu Liu",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.32094",
+   "title": "Clinical3D-Bench: Evaluating and Improving Spatial Intelligence of Multimodal LLMs in Hospital Environments",
+   "summary": "Spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.32094",
+   "pdf_url": "https://arxiv.org/pdf/2611.32094",
+   "authors": "Yang Bai, Yingzhi Xia, Ling Lin, Jun Cheng, Lin Fu, Huazhu Fu",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.32029",
+   "title": "Do Occupancy World Models Really Follow Actions?",
+   "summary": "Occupancy world models predict future 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.32029",
+   "pdf_url": "https://arxiv.org/pdf/2611.32029",
+   "authors": "Jongseong Bae, Ha Young Kim",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.31601",
+   "title": "RePT: 3D Geometry Emerges from 2D Relational Pretraining",
+   "summary": "Learning spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.31601",
+   "pdf_url": "https://arxiv.org/pdf/2611.31601",
+   "authors": "Xize Duan, Binke Hou, Xingqiao Huang, Xinyuan Guan, Jiaxin Huang, Kaiyuan Hu, Zipeng Sun, Hong Kang, Meng Bi, Xue Liu, Yili Jin",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.31475",
+   "title": "SpatialCraft: Evolving Procedural Intelligence from Experience and Skills for Spatial Reasoning Agents",
+   "summary": "Spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.31475",
+   "pdf_url": "https://arxiv.org/pdf/2611.31475",
+   "authors": "Xiwei Liu, Yulong Li, Xuhui Li, Zhixiang Lu, Haolin Yang, Jianxu Chen, Yifan Lu, Di Fan, Yutong Xie",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.31215",
+   "title": "Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning",
+   "summary": "Humans explore unfamiliar spaces with purpose, deciding where to look until they have gathered the evidence a spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.31215",
+   "pdf_url": "https://arxiv.org/pdf/2611.31215",
+   "authors": "Xiwei Liu, Yulong Li, Xuhui Li, Xinlin Zhuang, Zhixiang Lu, Haolin Yang, Jianxu Chen, Yifan Lu, Zhiran Zhang, Yutong Xie",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.31096",
+   "title": "Leakage-Safe Auditing of Attribution-Driven Data Curation in Medical Imaging",
+   "summary": "When can an attribution-derived anomaly justify changing a medical-imaging training set? We formulate attribution-driven curation as three separately testable claims: anomaly detection, harmfulness estimation, and intervention utility. We test the first and third using a patient-disjoint, identifier-preserving audit of a 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.31096",
+   "pdf_url": "https://arxiv.org/pdf/2611.31096",
+   "authors": "Malay Phadke, Akshay Gokhale",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.31021",
+   "title": "Parsing Visual Latents for Multimodal Spatial Reasoning",
+   "summary": "Spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.31021",
+   "pdf_url": "https://arxiv.org/pdf/2611.31021",
+   "authors": "Zhuoying Yang, Yichen Guo, Kathy Jia, Zichang Su, Ayesha Kashif, Nange Hai, Jeffrey Ming Han Li, Zhewen He, Silvio Kempf, Ni Jiachen, Junjie Yang, Muhammad Hamza, Zakaria El Ouahidi, Gabriel Azpitarte, Manling Li, Yi Fang, Shuhong Liu, Mengyu Wang",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.30445",
+   "title": "Implicit Neural Representation for 3D Radio Map Compression in Low-Altitude Environments",
+   "summary": "Low-altitude wireless networks require accurate 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.30445",
+   "pdf_url": "https://arxiv.org/pdf/2611.30445",
+   "authors": "Jiaming Cheng, Wei Chen, Yuchen Li, Bo Ai, Jun Zhang",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.29969",
+   "title": "CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes",
+   "summary": "Situated 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.29969",
+   "pdf_url": "https://arxiv.org/pdf/2611.29969",
+   "authors": "Xiaoqian Hu, Ruihong Qiu, Yanran Tang, Sen Wang",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.29542",
+   "title": "Seeing vs. Knowing: Counterfactual Supervision and Correction for 3D-Aware Object Editing",
+   "summary": "Rotating, translating, or rescaling an object in a photograph requires revealing unseen surfaces, preserving visible appearance, and updating shadows and reflections. Reconstructed 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.29542",
+   "pdf_url": "https://arxiv.org/pdf/2611.29542",
+   "authors": "Jian Zahng, Zhijun Zhang",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.29293",
+   "title": "GALILEO: Geometric RoPE with Galilean Key Transport for Dynamic Scenes",
+   "summary": "Geometry-aware rotary positional encodings, such as RayRoPE, help attention reason about the 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.29293",
+   "pdf_url": "https://arxiv.org/pdf/2611.29293",
+   "authors": "Youngmin Kim, Seonghyun Jin, Jong Chul Ye",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.29168",
+   "title": "SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence",
+   "summary": "Embodied assistants and wearable devices need 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.29168",
+   "pdf_url": "https://arxiv.org/pdf/2611.29168",
+   "authors": "Duy Tran Thanh",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.28649",
+   "title": "S-Mind: Internalizing Multi-View Geometry for Spatial Intelligence",
+   "summary": "Spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.28649",
+   "pdf_url": "https://arxiv.org/pdf/2611.28649",
+   "authors": "Muxin Fu, Peike Yu, Guibin Zhang, Wenrui Zhou, Runze Liu, Lang Feng, Fuchao Yang, Feng Chen, Yixuan Li, Mengao Zhang, Shiying Zhang, Wen Shen, Ling Pan, Shuicheng Yan, Bo An",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.28197",
+   "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
+   "summary": "Coding agents can translate 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.28197",
+   "pdf_url": "https://arxiv.org/pdf/2611.28197",
+   "authors": "Changyu Du, Stavros Nousias, Syed Salman Ahmed, Kai Dietmair, Mohammad Alrabab'h, André Borrmann",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.27057",
+   "title": "Learning 3D MRI Representations with Generative Adversarial Networks",
+   "summary": "Learning representations of visual images is a challenging task. It requires extracting abstract patterns from high-dimensional data without explicit supervision. This becomes pronounced with 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.27057",
+   "pdf_url": "https://arxiv.org/pdf/2611.27057",
+   "authors": "Sujeet Lahane, Sapna Mishra, Akash Suryavanshi, Tapan Gandhi, Bharat Biswal",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.26177",
+   "title": "SpatialScout-V2: Can VLM Agents Actively Explore Real-World 3D Scenes and Localize Objects?",
+   "summary": "Spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.26177",
+   "pdf_url": "https://arxiv.org/pdf/2611.26177",
+   "authors": "Zhaoxi Zhang, Hao Liang, Linxuan Wu, Yiming Xu, Yifu Yuan, Kun Liang, Chenming Tang, Meiyi Qiang, Wentao Zhang, Weikang Li, Yunfang Wu",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.25387",
+   "title": "TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs",
+   "summary": "Humans act in the visual world by inferring the 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.25387",
+   "pdf_url": "https://arxiv.org/pdf/2611.25387",
+   "authors": "Xuwei Ding, Skylar Zhai, Linxin Song, Jiarui Feng, Dongqi Fu, Huajun Xi, Junnan Li, Jingcheng Liang, Jieyu Zhao, Yinglong Xia, Hong Li, Jian Kang",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.22482",
+   "title": "LeViT-UNet++: Towards Balanced Fine-Grained Details and Context for Efficient Medical Image Segmentation",
+   "summary": "Efficient medical image segmentation is essential for clinical applications requiring fast and accurate delineation, such as surgical navigation, radiation therapy, and real-time image-guided intervention. Despite substantial advances in convolutional neural networks and Transformers, attaining high accuracy under limited computational resources remains difficult, because reducing model complexity often sacrifices fine-grained structural details and global context modeling, yielding an unfavorable accuracy-efficiency trade-off. To address this, we propose LeViT-UNet++, an efficient encoder-decoder architecture that better balances local detail preservation and global context modeling. Specifically, we introduce a Haar Wavelet Multi-Scale Downsampling (HWMD) module that decomposes feature representations into low- and high-frequency components to extract multi-scale structural information, thereby mitigating detail loss during downsampling. We further develop a depthwise convolution-based decoder that integrates multi-scale global representations from Transformer blocks with local spatial",
+   "arxiv_url": "https://arxiv.org/abs/2611.22482",
+   "pdf_url": "https://arxiv.org/pdf/2611.22482",
+   "authors": "Guoping Xu, Jinling Zhu, Liuyue Li",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2611.22464",
+   "title": "MAVE: Reconstructing Editable 3D Blockouts from Film Shots",
+   "summary": "Animated 3D",
+   "arxiv_url": "https://arxiv.org/abs/2611.22464",
+   "pdf_url": "https://arxiv.org/pdf/2611.22464",
+   "authors": "Yifan Chang, Jian Yang, Jiangnan Shao, Xiaofeng Wang, Zhaoxin Fan, Renjing Xu, Ming Lu, Xingang Wang, Zheng Zhu",
+   "submitted": "",
+   "queries": [
+    "spatial intelligence 3D"
+   ]
+  },
+  {
+   "id": "2612.02446",
+   "title": "WASD: Writing Agents Steer Dreams",
+   "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic",
+   "arxiv_url": "https://arxiv.org/abs/2612.02446",
+   "pdf_url": "https://arxiv.org/pdf/2612.02446",
+   "authors": "Xi Lin, Zhixu Li, Wenqian Zhang, Zhenghao Ni, Dayong Fang, Jiachen Li",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.02347",
+   "title": "Beyond the Average Velocity: Temporal Moments and a Legendre View of MeanFlow",
+   "summary": "MeanFlow learns the average velocity of a flow over a time interval, which lets a generative model",
+   "arxiv_url": "https://arxiv.org/abs/2612.02347",
+   "pdf_url": "https://arxiv.org/pdf/2612.02347",
+   "authors": "Venkataraman Natarajan Iyer",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.02243",
+   "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+   "summary": "Multimodal large language models",
+   "arxiv_url": "https://arxiv.org/abs/2612.02243",
+   "pdf_url": "https://arxiv.org/pdf/2612.02243",
+   "authors": "Jinghua Hou, Zhe Liu, Yuxiang Lu, Zhenya Yang, Hengshuang Zhao",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.02100",
+   "title": "UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing",
+   "summary": "Robotic",
+   "arxiv_url": "https://arxiv.org/abs/2612.02100",
+   "pdf_url": "https://arxiv.org/pdf/2612.02100",
+   "authors": "Haohua Que, Yishan Wang, Haojia Gao, Mingkai Liu, Qian Zhang, Aolin You, Rong Zhao, Qi Wei, Hua Li, Fei Qiao",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.02078",
+   "title": "SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation",
+   "summary": "World",
+   "arxiv_url": "https://arxiv.org/abs/2612.02078",
+   "pdf_url": "https://arxiv.org/pdf/2612.02078",
+   "authors": "Zihan Guan, Chaojun Ni, Zhekai Wang, Xinyu Zhou, Xiaofeng Wang, Zhenliang He, Shiji Zhou, Zheng Zhu, Shiguang Shan",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.02077",
+   "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+   "summary": "World",
+   "arxiv_url": "https://arxiv.org/abs/2612.02077",
+   "pdf_url": "https://arxiv.org/pdf/2612.02077",
+   "authors": "Ruonan Yu, Junyi Hu, Zigeng Chen, Zhenxiong Tan, Heshuai Li, Weihao Yu, Songhua Liu, Xinchao Wang",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.02074",
+   "title": "Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA",
+   "summary": "Selective visual attention allows biological systems to process only behaviorally relevant regions of a scene, combining stimulus-driven saliency with goal-directed control. Spiking models",
+   "arxiv_url": "https://arxiv.org/abs/2612.02074",
+   "pdf_url": "https://arxiv.org/pdf/2612.02074",
+   "authors": "Rayane Rocha, Paolo Ritirato, Piotr Wzorek, Tomasz Kryjak, Karla Stepanova, Giulia D Angelo",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.02040",
+   "title": "Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video",
+   "summary": "Accurately recovering human motion in the context of a 3D environment is fundamental to creating realistic digital twins, immersive AR/VR experiences, and context-aware robotics",
+   "arxiv_url": "https://arxiv.org/abs/2612.02040",
+   "pdf_url": "https://arxiv.org/pdf/2612.02040",
+   "authors": "Dror Moran, Uri Patish, Itai Druker, Wojciech Zielonka, Egor Zakharov",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.02020",
+   "title": "World Action Models Are Strong Semi-Supervised Imitation Learners",
+   "summary": "World",
+   "arxiv_url": "https://arxiv.org/abs/2612.02020",
+   "pdf_url": "https://arxiv.org/pdf/2612.02020",
+   "authors": "Jiachen Jiang, Zheda Mai, Huminhao Zhu, Yifei Yao, Zhihui Zhu",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01901",
+   "title": "CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts",
+   "summary": "This paper investigates whether diverse task contexts derived from robot",
+   "arxiv_url": "https://arxiv.org/abs/2612.01901",
+   "pdf_url": "https://arxiv.org/pdf/2612.01901",
+   "authors": "Zeyu Guo, Cong Wan, Zhihui Cai, Jingzhou You, Songlin Dong, Zhiheng Ma, Xinyuan Chang, Tianle Shi, Lin Peng, Zeyang Zhao, Ming Yu, Jizhou Han, Qiang Wang, Chenfei Xu, Yihong Gong",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01851",
+   "title": "SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows",
+   "summary": "Reliable laboratory automation requires robot",
+   "arxiv_url": "https://arxiv.org/abs/2612.01851",
+   "pdf_url": "https://arxiv.org/pdf/2612.01851",
+   "authors": "Hongtao Zhang, Yili Tang, Jiarui Li, Zhangrui Zhao, Qing Hu, Yuan Gao, Haoxiang Ma, Haotong Luan, Chaojian Shi, Quanli Xuan, Jiankun Ren, Xinyi Ye, Jin Dai, Yunsong Zhou, Dongzhan Zhou, Dong Wang, Zhigang Wang, Xing Gao, Kailin Li, Yang Li, Zhaoyang Lyu, Xiaoxu Xu, Xinyu Zhan, Yuxiang Zhou, Liqun He , et al. (5 additional authors not shown)",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01845",
+   "title": "Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation",
+   "summary": "Vision-Language-Action (VLA) models",
+   "arxiv_url": "https://arxiv.org/abs/2612.01845",
+   "pdf_url": "https://arxiv.org/pdf/2612.01845",
+   "authors": "Shuyang Hao, Shuaijun Liu, Chenglong Zhang, Feiyang You, Ningxin Su",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01719",
+   "title": "DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation",
+   "summary": "World",
+   "arxiv_url": "https://arxiv.org/abs/2612.01719",
+   "pdf_url": "https://arxiv.org/pdf/2612.01719",
+   "authors": "Haotian Zheng, Evan Zhang, Haoyuan Chen, Yue Su, Weidong Tang, Bin Xu, Pengfei Zhou, Zhenglin Wan, Wei Wang, Wangbo Zhao",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01526",
+   "title": "ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models",
+   "summary": "Effective adaptation of Vision-Language-Action (VLA) models",
+   "arxiv_url": "https://arxiv.org/abs/2612.01526",
+   "pdf_url": "https://arxiv.org/pdf/2612.01526",
+   "authors": "Josep Marques, Aecheon Jung, Woohyeok Bang, Soyun Choi, Seunggyu Kim, Taekyung Kim, Sunwoo Lee, Sungeun Hong",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01467",
+   "title": "PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models",
+   "summary": "Vision-language-action (VLA) models",
+   "arxiv_url": "https://arxiv.org/abs/2612.01467",
+   "pdf_url": "https://arxiv.org/pdf/2612.01467",
+   "authors": "Minseok Kim, Sangdon Park",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01440",
+   "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
+   "summary": "Event sensing encodes local brightness changes with fine temporal structure, complementing the appearance and semantic context of RGB images. Yet exploiting this complementary signal for robot",
+   "arxiv_url": "https://arxiv.org/abs/2612.01440",
+   "pdf_url": "https://arxiv.org/pdf/2612.01440",
+   "authors": "Yinan Zhu, Jianjie Fang, Lizhi Sun, Ziyou Wang, Jiacheng Xu, Haoyang Wang, Chen Gao, Xinlei Chen",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01411",
+   "title": "DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation",
+   "summary": "Action-conditioned video world",
+   "arxiv_url": "https://arxiv.org/abs/2612.01411",
+   "pdf_url": "https://arxiv.org/pdf/2612.01411",
+   "authors": "Junbin Xie, Kaixi Zhou, Zhuo Li, Mingyue Zhou, Ruibing Hou, Hong Chang, Shiguang Shan",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01281",
+   "title": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+   "summary": "Interactive navigation requires agents to jointly perform perception, navigation, and interaction in partially observable and state-changing environments. However, existing navigation approaches generally assume static environments or support only limited forms of interaction, restricting their applicability to complex long-horizon tasks. This paper presents HarnessNav-0, a generalizable interactive navigation agent based on a hierarchical Agent-Skill-Robot",
+   "arxiv_url": "https://arxiv.org/abs/2612.01281",
+   "pdf_url": "https://arxiv.org/pdf/2612.01281",
+   "authors": "Yiei Wang, Delun Li, Rui Chen, Xueyao Wei, Xiheng Yu, Qi Wang, Xingyu Chen, Junzhi Yu",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01123",
+   "title": "DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models",
+   "summary": "Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot",
+   "arxiv_url": "https://arxiv.org/abs/2612.01123",
+   "pdf_url": "https://arxiv.org/pdf/2612.01123",
+   "authors": "Dongting Li, Shilong Tao, Tianyi Zhang, Jie Hu, Zipeng Ye, Yuchen Xie",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01109",
+   "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
+   "summary": "Code-as-Policies enables vision-language models",
+   "arxiv_url": "https://arxiv.org/abs/2612.01109",
+   "pdf_url": "https://arxiv.org/pdf/2612.01109",
+   "authors": "Jizhong Li, Mufan Shi, Nan Min, DaLi Zhou, Shunlin Lu, Ziyi Ye, Zuxuan Wu, Yu-Gang Jiang",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01086",
+   "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+   "summary": "World",
+   "arxiv_url": "https://arxiv.org/abs/2612.01086",
+   "pdf_url": "https://arxiv.org/pdf/2612.01086",
+   "authors": "Arman Akbari, Fan Zhang, Christopher Hazard, Haoming Li, Mahimana Bhatt, Cheng Fei, Yu Ding, Jian Zheng",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.01027",
+   "title": "AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models",
+   "summary": "Vision-Language-Action (VLA) models",
+   "arxiv_url": "https://arxiv.org/abs/2612.01027",
+   "pdf_url": "https://arxiv.org/pdf/2612.01027",
+   "authors": "JunLin Cui, Min Ren, Liuyu Xiang, Zhenbo Xu, Zhaofeng He",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00997",
+   "title": "SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching",
+   "summary": "Vision-language-action (VLA) models",
+   "arxiv_url": "https://arxiv.org/abs/2612.00997",
+   "pdf_url": "https://arxiv.org/pdf/2612.00997",
+   "authors": "Guoying Sun, Weiyu Guo, Tong Shao, Yiren Zhao, Yongkui Yang, Junyu Long, Chenyang Jiang, Jianyu Chen, Ziyang Rao, Yandong Guo, Jie Liu, Jingyong Su",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00978",
+   "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+   "summary": "General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World",
+   "arxiv_url": "https://arxiv.org/abs/2612.00978",
+   "pdf_url": "https://arxiv.org/pdf/2612.00978",
+   "authors": "Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaoming Wu, Xuzeng Fan, Shaopeng Yin, Bixuan Jin, Xiu Su, Tao Huang, Chen Change Loy, Dacheng Tao , et al. (1 additional authors not shown)",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00969",
+   "title": "WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image",
+   "summary": "Scaling robot",
+   "arxiv_url": "https://arxiv.org/abs/2612.00969",
+   "pdf_url": "https://arxiv.org/pdf/2612.00969",
+   "authors": "Lifu Wei, Songhe Wang, Shixun Huang, Siyuan Chen, Heng Zhang, Weijia Zeng, Caoliwen Wang, Yuyang Wang, Kwang Moo Yi, Chuang Gan, Bo Dong, Xiao Cui, Chao Liu, David J. Miller, Peter Yichen Chen",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00846",
+   "title": "ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis",
+   "summary": "Generalist robot",
+   "arxiv_url": "https://arxiv.org/abs/2612.00846",
+   "pdf_url": "https://arxiv.org/pdf/2612.00846",
+   "authors": "Makoto Sato, Nobuaki Fukuchi, Kei Kase",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00711",
+   "title": "ReKAP: Residual Koopman Adaptation of Pretrained World Models",
+   "summary": "A pretrained world",
+   "arxiv_url": "https://arxiv.org/abs/2612.00711",
+   "pdf_url": "https://arxiv.org/pdf/2612.00711",
+   "authors": "Yinhong Qin, Sriram S. K. S. Narayanan, Umesh Vaidya, Luyang Zhao",
+   "submitted": "to L4DC 2027",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00695",
+   "title": "Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning",
+   "summary": "Why would a robot",
+   "arxiv_url": "https://arxiv.org/abs/2612.00695",
+   "pdf_url": "https://arxiv.org/pdf/2612.00695",
+   "authors": "Hyungmin Kim, Jinhyeok Jang, Min-Gyu Kim",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00657",
+   "title": "Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments",
+   "summary": "World",
+   "arxiv_url": "https://arxiv.org/abs/2612.00657",
+   "pdf_url": "https://arxiv.org/pdf/2612.00657",
+   "authors": "Lixuan He, Howard Ji, Howard Xiao, Chenyuan Zhou, Yang You, Yi Ma, Yining Hong, Gordon Wetzstein, Leonidas Guibas",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00636",
+   "title": "Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation",
+   "summary": "Robotic",
+   "arxiv_url": "https://arxiv.org/abs/2612.00636",
+   "pdf_url": "https://arxiv.org/pdf/2612.00636",
+   "authors": "Mohsen Kaboli",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00609",
+   "title": "Trivialized Generative Models on Lie Groups",
+   "summary": "Many problems in diverse fields involve data that naturally live on Lie groups. However, existing Riemannian and Lie group generative models",
+   "arxiv_url": "https://arxiv.org/abs/2612.00609",
+   "pdf_url": "https://arxiv.org/pdf/2612.00609",
+   "authors": "Neil He, Meenal Jhajharia, Qianxi Wu, Chaoran Cheng, Arindam Banerjee, Ge Liu",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00432",
+   "title": "Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence",
+   "summary": "Robotic",
+   "arxiv_url": "https://arxiv.org/abs/2612.00432",
+   "pdf_url": "https://arxiv.org/pdf/2612.00432",
+   "authors": "Mohsen Kaboli",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00389",
+   "title": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation",
+   "summary": "The emergence of autonomous skills in humanoid robots",
+   "arxiv_url": "https://arxiv.org/abs/2612.00389",
+   "pdf_url": "https://arxiv.org/pdf/2612.00389",
+   "authors": "Miguel Rojas, Mauricio Araya",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2612.00270",
+   "title": "WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency",
+   "summary": "Existing works attempting to evaluate world",
+   "arxiv_url": "https://arxiv.org/abs/2612.00270",
+   "pdf_url": "https://arxiv.org/pdf/2612.00270",
+   "authors": "Tarık Buğra Akbaş, Sude Önder, Omer Burak Cinar, Yağmur Türkmen, Sinan Kalkan, Jiaee Cheong",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41908",
+   "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+   "summary": "Simulation-trained policies can fail entirely on real robots",
+   "arxiv_url": "https://arxiv.org/abs/2611.41908",
+   "pdf_url": "https://arxiv.org/pdf/2611.41908",
+   "authors": "Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang, Li Yi",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41903",
+   "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+   "summary": "Anticipating how actions and cameras reshape the observed world",
+   "arxiv_url": "https://arxiv.org/abs/2611.41903",
+   "pdf_url": "https://arxiv.org/pdf/2611.41903",
+   "authors": "Shu Han, Bohan Li, Shuaiwei Wang, Gen Li, Hangyu Li, Yu Dong, Ji Wu, Hao Zhao, Xiaopeng Li",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41797",
+   "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+   "summary": "Everyday world",
+   "arxiv_url": "https://arxiv.org/abs/2611.41797",
+   "pdf_url": "https://arxiv.org/pdf/2611.41797",
+   "authors": "Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, Ziwei Liu",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41794",
+   "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+   "summary": "Generative models",
+   "arxiv_url": "https://arxiv.org/abs/2611.41794",
+   "pdf_url": "https://arxiv.org/pdf/2611.41794",
+   "authors": "Tzu-Yuan Huang, Yi Yue, Dai-Jie Wu, Stefan Sosnowski, Shih-Hsin Wang, Kenneth Marino, Armin Lederer, Sandra Hirche",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41771",
+   "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+   "summary": "Model",
+   "arxiv_url": "https://arxiv.org/abs/2611.41771",
+   "pdf_url": "https://arxiv.org/pdf/2611.41771",
+   "authors": "Matthias Heyrman, Marco Hutter",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41757",
+   "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+   "summary": "Evaluating embodied world",
+   "arxiv_url": "https://arxiv.org/abs/2611.41757",
+   "pdf_url": "https://arxiv.org/pdf/2611.41757",
+   "authors": "Chengzhi Wang, Yuke Zhao, Zanyang Huang, Zeyu Zhang, Shiyuan Zhang, Weijie Wang, Akide Liu, Jiasheng Tang, Yinghao Yu, Bohan Zhuang",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41721",
+   "title": "Checkerboard No More: Camera Self-Calibration from Robot Kinematics",
+   "summary": "Robot",
+   "arxiv_url": "https://arxiv.org/abs/2611.41721",
+   "pdf_url": "https://arxiv.org/pdf/2611.41721",
+   "authors": "Yingjia Zhang, Meryl Zhang, Yunhao Cao, Yu Xiang, Kuan Fang",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41697",
+   "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+   "summary": "Humanoid robots",
+   "arxiv_url": "https://arxiv.org/abs/2611.41697",
+   "pdf_url": "https://arxiv.org/pdf/2611.41697",
+   "authors": "Yutian Zhang, Siyuan Ma, Runhan Huang, Hanyu Zhu, Yudong Gao, Boshi Zhang, Fenghua Zhang, Yuhang Ming, Haozhen Chi, Dibo Hou, Xiaojin Huang, Qiaojun Yu",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41672",
+   "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+   "summary": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World",
+   "arxiv_url": "https://arxiv.org/abs/2611.41672",
+   "pdf_url": "https://arxiv.org/pdf/2611.41672",
+   "authors": "Jiaqi Li, Guangming Wang, Shuntian Zheng, Zitong Zhang, Hoang Hai Pham, Yu Fang, Sai Gu, Hesheng Wang, Yu Guan",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41666",
+   "title": "Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study",
+   "summary": "World",
+   "arxiv_url": "https://arxiv.org/abs/2611.41666",
+   "pdf_url": "https://arxiv.org/pdf/2611.41666",
+   "authors": "Haoran Ding, Wen Yang, Tianyu Liu, Dong An, Yoshihiko Nakamura, Guangyi Liu, Anqing Duan",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41658",
+   "title": "RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation",
+   "summary": "Humanoid robots",
+   "arxiv_url": "https://arxiv.org/abs/2611.41658",
+   "pdf_url": "https://arxiv.org/pdf/2611.41658",
+   "authors": "Kun Song, Luyao Zhang, Wenqi Ge, Yin Zhang, Zejia Liu, Tengye Xu, Dongjie Yu, Zhen Fu, Hua Chen, Jia Pan",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41627",
+   "title": "Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret",
+   "summary": "Simulators, world",
+   "arxiv_url": "https://arxiv.org/abs/2611.41627",
+   "pdf_url": "https://arxiv.org/pdf/2611.41627",
+   "authors": "Michele Viola",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  },
+  {
+   "id": "2611.41507",
+   "title": "RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation",
+   "summary": "Despite considerable advances in robotics",
+   "arxiv_url": "https://arxiv.org/abs/2611.41507",
+   "pdf_url": "https://arxiv.org/pdf/2611.41507",
+   "authors": "Yu Bai, Ziyi Bai, Ming-Ming Yu, Chaojie Li, Chaoyi Xu, Jintao Li, Siqi Li, Boyu Li, Xinrun Xu, Shuyi Lin, Heng Wang, Zhiwei Yu, Börje F. Karlsson",
+   "submitted": "",
+   "queries": [
+    "world model robot"
+   ]
+  }
+ ]
+}
