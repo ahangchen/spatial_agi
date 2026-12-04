@@ -6224,3 +6224,35 @@
    - 关键词: WAM训练效率, future token层旁路, 边界锚定路由(头2+尾K-2), U形层敏感度, 线性readout证据链, 零新增参数, 训练推理同构, 三范式通用, GFLOPs-2.04×
    - 文档: papers/2026-12-03_05_LeanWAM_Lean_Imagination_Efficient_World_Action_Model_Training.md
    - 亮点: 指出WAM训练的future token全深度处理是从视频生成继承的结构性冗余——观测流是空间知识载体（全程精炼）、未来流是消费者（浅进深出）；联合/逆动力学/纯表示三范式通用省2×算力且成功率持平或更高，确立"模态角色决定计算深度"的多流架构设计定律
+
+## 2026-12-04 研究的论文（精选5篇）
+
+1. **WAMderer: Spatially Grounded World-Action Model for Coherent Traversals** - arXiv:2612.04359
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 世界动作模型, 图像对齐Plücker raymap动作token, 共享3D RoPE跨模态对齐, 几何引导残差一致性, 目标相对监督, 视频动作一致性度量, CARLA穿越数据集
+   - 文档: papers/2026-12-04_01_WAMderer_Spatially_Grounded_World_Action_Model_for_Coherent_Traversals.md
+   - 亮点: 点破"视觉可信≠几何一致"的WAM隐疾——生成的相机轨迹与视频恢复运动不一致；用共享VAE编码raymap让动作模态复用视频DiT先验、共享RoPE解决异分辨率空间对应、潜在残差层几何约束保留视角相关效应；把"空间对齐"变成可训练损失+可评测指标（轨迹比对），是动作-观测联合生成的完整性模板
+
+2. **SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion** - arXiv:2612.03074
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: Real2Sim2Real, 3DGS数字孪生, test-time training, 人形步行, 逐材质摩擦, TSDF碰撞mesh, 涌现避障行为, Unitree G1真机
+   - 文档: papers/2026-12-04_02_SplatSlopes_Real2Sim2Real_RGB_D_Test_Time_Training_Humanoid_Locomotion.md
+   - 亮点: 手机拍摄93分钟→splat+mesh+材质摩擦的现场数字孪生，test-time微调让人形策略成功率平均+23pp且跨策略/跨环境泛化（在合成测试上也赢）；avoid-leaves只靠RGB在未见场景绕障并经遮挡实验排除位置记忆——空间的外观、几何、物理三层可用一部手机捕获，证明"到哪儿学哪儿"的TTT闭环已工程可行
+
+3. **DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?** - arXiv:2612.04225
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 世界模型域偏移, 受控场景偏移基准, turn-response控制保持度, LoRA轻量适应, 8 episodes/2%更新, 跨三骨干一致性, PSNR/LPIPS恢复量化
+   - 文档: papers/2026-12-04_03_DoomShift_How_Much_Adaptation_Do_World_Models_Need_Under_Domain_Shift.md
+   - 亮点: 首个在同一游戏内换地图、用录制帧给世界模型打分的受控基准——物理不变只变场景时，三骨干一致"保留控制、丢失外观"（PSNR掉2.8-3.3dB、turn-response保持）；rank-16 LoRA在8个episode、2%原更新量上恢复72-76% LPIPS且一半收益来自前150-250 updates；世界模型现场校准从研究问题变成运维问题
+
+4. **JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback** - arXiv:2612.04116
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 均匀监督问题, JEPA潜在世界模型, 条件流匹配多假设, MLLM结果评判, JudgeGRFO组内相对反馈, 选择性反馈拒收, EgoDex/Physion/Maze
+   - 文档: papers/2026-12-04_04_JudgeJEPA_Outcome_Aware_Latent_World_Modeling_Group_Relative_Feedback.md
+   - 亮点: 命名并形式化"均匀监督问题"——逐点回归对接触点小误差与背景大误差一视同仁，稀释任务关键的空间交互信号；解法是让模型想象K个候选未来、渲染后果交给MLLM+几何反馈做组内相对评判、reward-weighted flow matching把结果级监督传回JEPA预测器；失败假设经对比产生监督，"预测-评判-改进"闭环在四基准SOTA
+
+5. **Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models** - arXiv:2612.03325
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: VLA背侧通路, 类型化隐状态读出(Point/OFG/VTG), 无文本flow动作专家, 语言仅以几何到控制, 契约式教师, 接口因果消融, SimplerEnv WidowX 78.1% SOTA
+   - 文档: papers/2026-12-04_05_Beyond_Text_Coordinates_A_Dorsal_Pathway_for_Vision_Language_Action_Models.md
+   - 亮点: 把神经科学腹侧/背侧双通路转译成VLA架构原则——冻结VLM管识别推理、轻量头从隐状态直接解码类型化几何、动作专家零文本输入；移除类型化token掉25-44点、不用它们训练的专家80.8%→9.0%，证明几何接口是通路而非辅助件；比文本坐标解码快6.7-6.9×，真机同法同数据超π0.5达28点
