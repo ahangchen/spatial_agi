@@ -6256,3 +6256,35 @@
    - 关键词: VLA背侧通路, 类型化隐状态读出(Point/OFG/VTG), 无文本flow动作专家, 语言仅以几何到控制, 契约式教师, 接口因果消融, SimplerEnv WidowX 78.1% SOTA
    - 文档: papers/2026-12-04_05_Beyond_Text_Coordinates_A_Dorsal_Pathway_for_Vision_Language_Action_Models.md
    - 亮点: 把神经科学腹侧/背侧双通路转译成VLA架构原则——冻结VLM管识别推理、轻量头从隐状态直接解码类型化几何、动作专家零文本输入；移除类型化token掉25-44点、不用它们训练的专家80.8%→9.0%，证明几何接口是通路而非辅助件；比文本坐标解码快6.7-6.9×，真机同法同数据超π0.5达28点
+
+## 2026-12-05 研究的论文（精选5篇）
+
+1. **MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models** - arXiv:2612.02737
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 运动几何鸿沟, 轨迹等价性基准, 多视角受控渲染, ego/exo参考系变换, MapMaker几何文本地图, 外观捷径诊断, Guibas组
+   - 文档: papers/2026-12-05_01_MEANDER_Diagnosing_and_Bridging_the_Motion_Geometry_Gap_in_VLMs.md
+   - 亮点: 同一3D轨迹7相机5环境受控渲染，干净分离外观/视角因素——前沿VLM外观不变>97%但视角变换大幅掉分、开源4B-30B在随机线以下、所有模型偏屏幕空间描述；MapMaker把运动编译成结构化文本地图，zero-shot+6.8p并泛化到6个外部导航驾驶基准（+5.8p）；为Spatial AGI提供"控制外观变量的评测之镜"和"几何前端+语言后端"架构证据
+
+2. **ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration** - arXiv:2612.02234
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 基础模型编排, 单图HSI运动合成, VLM关键帧解析, affordance snapping, 接触优化, 约束运动扩散, training-free
+   - 文档: papers/2026-12-05_02_ENACT_Single_Image_Human_Scene_Interaction_Motion_from_Language.md
+   - 亮点: "瓶颈是组合不是能力"——一个VLM+七个冻结专家（MoGe/Grounded-SAM/SAM 3D/FLUX/GVHMR/InteractVLM/Kimodo）从单图+文本合成场景感知全身交互运动，穿透率与脚滑动优于用完整3D场景训练的基线；VLM只管语义、几何交给优化器的分工，与ReKep范式呼应，是编排式空间智能的标杆案例
+
+3. **EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments** - arXiv:2612.03496
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 物理高斯世界, 所见即所触, 共享协方差渲染与接触, EF形状定律, 窗口化多分辨率MPM, 消费级多GPU协同, 弹塑性数字孪生
+   - 文档: papers/2026-12-05_03_EPGS_World_Contactable_Physical_Gaussian_Worlds_Real_Time_Robot_Simulation.md
+   - 亮点: 渲染与接触共享同一演化协方差（"what you see is what you touch"），EF定律从数学上禁止塑性剪切拉长高斯（1.5 vs 18.3）；窗口化多分辨率+移动活跃窗口保留永久车辙印痕；4×RTX 4090无P2P实时弹塑性交互——空间表示从视觉层升级到物理层，有记忆的物理空间
+
+4. **GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos** - arXiv:2612.04905
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 前馈4D重建, 单目视频, 显式时间属性(时间步/寿命/速度), 双头几何外观解耦, 选择性寿命约束, 交替注意力, 实时动态NVS
+   - 文档: papers/2026-12-05_04_GAMMA_Feed_Forward_4D_Gaussian_Reconstruction_Monocular_Videos.md
+   - 亮点: 把VGGT式前馈革命推进到动态场景——共享静态重建主干+显式时间参数（t_i/l_i/v_i/ω_i），数秒单次前向取代小时级逐场景优化；选择性寿命约束让原语在运动不连续处"生灭"，用表示拓扑变化吸收遮挡与消失；仅位姿单目视频即可训练，动态空间感知可规模化的关键组件
+
+5. **StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting** - arXiv:2612.05243
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 4D占用预测, 直接4D场建模, 结构化4D高斯, 任意时刻并行采样, 无自回归rollout, 规划感知双向耦合, 自车相对坐标系
+   - 文档: papers/2026-12-05_05_StreamOcc_4D_Gaussian_Splatting_Stream_Occupancy_Forecasting.md
+   - 亮点: 世界模型的务实形态——未来不是帧序列而是显式可查询的时空场：带时间中心/时长/平面速度的4D高斯覆盖整个预测区间，任意时刻并行采样、零rollout误差累积；规划嵌入反向条件化场景精炼实现感知-规划统一；Occ3D-nuScenes SOTA + 8.0 FPS，与GAMMA/EPGS-World共同指向"显式4D高斯场"作为Spatial AGI统一世界表示
