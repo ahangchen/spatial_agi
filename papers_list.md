@@ -6257,6 +6257,38 @@
    - 文档: papers/2026-12-04_05_Beyond_Text_Coordinates_A_Dorsal_Pathway_for_Vision_Language_Action_Models.md
    - 亮点: 把神经科学腹侧/背侧双通路转译成VLA架构原则——冻结VLM管识别推理、轻量头从隐状态直接解码类型化几何、动作专家零文本输入；移除类型化token掉25-44点、不用它们训练的专家80.8%→9.0%，证明几何接口是通路而非辅助件；比文本坐标解码快6.7-6.9×，真机同法同数据超π0.5达28点
 
+## 2026-12-06 研究的论文（精选5篇）
+
+1. **Embodied AI Progress Meta-Analysis: An Elo-Scale View** - arXiv:2611.37509
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 具身智能元分析, Elo量表, 两代模型断层, 6个月复利, 10倍加速, 能力前沿外推, 评测方法学, 大厂集中
+   - 文档: papers/2026-12-06_01_Embodied_AI_Progress_Meta_Analysis_Elo_Scale.md
+   - 亮点: 用Elo量表统一度量具身智能进展，实证两代模型断层与6个月翻倍的10倍加速复利；把"多快才算快"从直觉变成量表；为Spatial AGI投资/研究节奏提供宏观坐标系
+
+2. **Splagent: 3DGS-Guided Agentic Scene Discovery and Reconstruction** - arXiv:2612.03734
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: agent式场景发现, 3DGS引导, 分层度量, 补集覆盖率, 关键帧审计, 观测预算, ScanNet++, 防侥幸重建
+   - 文档: papers/2026-12-06_02_Splagent_3DGS_Guided_Agentic_Discovery_Reconstruction.md
+   - 亮点: 把"该重建什么"交给agent增量决定并用可执行的覆盖判据审计每一步——发现-审计闭环；补集覆盖率与关键帧判据把"拍够了没"变成几何问题；与ROAM的A/N/S、UA-WMP的可靠性共同构成2026"证据主义"浪潮
+
+3. **UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion** - arXiv:2612.04822
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 感知不确定性, 置信度头, posterior-prior KL, 置信度加权聚合, 风险-速度惩罚, RSSM, 四足运动, Tilt/Crawl
+   - 文档: papers/2026-12-06_03_UA-WMP_Uncertainty_Aware_World_Models_Perceptive_Legged_Locomotion.md
+   - 亮点: 四处外科手术式修改让世界模型运动策略"知道自己看没看清"——置信度头逐像素标注深度可靠性、KL分歧从训练正则升格为策略输入、不确定+高速时重罚；感知关键地形（Tilt/Crawl）收益最大；"疑空间"元认知进入空间运动控制
+
+4. **CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting** - arXiv:2612.05662
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 前馈3DGS, 角度覆盖采样ACS, Scene-Ray RoPE, 角度偏置, 支架间距缩放, 几何外观耦合, 固定基元预算, DL3DV
+   - 文档: papers/2026-12-06_04_CoReSplat_Coverage_Aware_Scaffold_Refinement_FeedForward_3DGS.md
+   - 亮点: 把"有限查询预算花在哪"形式化为纯几何问题——贪心最远角采样直接以图像空间覆盖为目标；SR-RoPE一个旋转算子双坐标系（自注意力全局位置/交叉注意力相机局部方向）；DL3DV全配置LPIPS最低、PSNR+1.19~1.72dB；空间表征经济学成为一等研究问题
+
+5. **ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification** - arXiv:2611.33143
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 具身主动空间智能, 证据核查, A/N/S三层, 严格任务成功, 失败模式分类学, 仿真oracle, 250任务, Isaac Sim
+   - 文档: papers/2026-12-06_05_ROAM-Bench_Embodied_Active_Spatial_Intelligence_Evidence_Verification.md
+   - 亮点: 用仿真oracle把"结果正确A"与"必需证据N"分开审计（T=A·N），暴露7个前沿VLM的侥幸正确与推理失败两种病；人类84%严格成功且零侥幸；评测从"看答案"走向"审过程"，证据核查成为具身评测新标准
+
 ## 2026-12-05 研究的论文（精选5篇）
 
 1. **MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models** - arXiv:2612.02737
