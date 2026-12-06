@@ -1,5 +1,37 @@
 # Spatial AGI Research Papers - Daily Analysis
 
+## 2026-12-07 研究的论文（精选5篇）
+
+1. **Next-WAM: Any-to-any World Action Model for Robotic Manipulation** - arXiv:2612.05971
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: any-to-any世界动作模型, Mixture-of-Transformers三专家, 未来帧注意力屏蔽, 语言推理专家, flow matching动作块, LIBERO 98.4%/LIBERO-Plus 72.5%
+   - 文档: papers/2026-12-07_01_Next-WAM_Any-to-any_World_Action_Model_Robotic_Manipulation.md
+   - 亮点: 理解/生成/动作三专家参数分离+掩码联合注意力解决表征干扰；未来帧只作训练监督推理零生成；语言推理的价值兑现在分布偏移（+21.0pp）——理解-想象-行动三脑架构模板
+
+2. **IPE: Inverse Physics Engine for Video** - arXiv:2612.06280
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 逆物理引擎, 外观先验×运动学似然贝叶斯融合, 反事实中训练, 像素对齐物理属性图, 密度/杨氏模量/摩擦, IPE-Real基准
+   - 文档: papers/2026-12-07_02_IPE_Inverse_Physics_Engine_for_Video.md
+   - 亮点: latent空间高斯乘积自动精度加权、运动无信息处优雅退化到先验；反事实组（首帧同单属性变）从数据层封死外观捷径；14个基准对全胜GPT-6 Astra（密度相关性0.808 vs 0.526）
+
+3. **Agentic Geometric Perception** - arXiv:2612.06322
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 主动式几何感知, 测试时程序搜索, 编码agent调度SOTA工具, 样本特定推理策略, 超per-sample oracle, NVIDIA
+   - 文档: papers/2026-12-07_03_Agentic_Geometric_Perception.md
+   - 亮点: 搜索对象从解升级为推理程序本身；12任务16基准15胜最高5.8×，零训练零prompt调优；胜过每样本oracle（12/15）证明组合出新能力——agentic空间智能范式的宣言
+
+4. **PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes** - arXiv:2612.01495
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 在线物理建图, 3DGS SLAM, DINOv3特征一鱼三吃, 外观×类别先验融合, 高斯过程测量传播, 互信息主动测量
+   - 文档: papers/2026-12-07_04_PhysMap_Online_Gaussian_Splatting_Mapping_Physical_Parameters.md
+   - 亮点: 首个建图过程中逐物体估计ρ/E/ν的系统（<2s vs 26s-70min）；实测值作为地图观测传播给相似物体；测3个物体全场误差-25%+——可交互空间地图的系统实现
+
+5. **S²Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models** - arXiv:2612.06133
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 双重稀疏性, 多尺度事件记忆, 逐出时回顾性运动评分, 表征保持LoRA适配, 掩码过去事件重建, 反事实历史干预
+   - 文档: papers/2026-12-07_05_S2Mem_Sparse_Cues_Decision_Relevant_Memory_VLA.md
+   - 亮点: FT 54.0% vs LoRA约束90.0%证明微调亲手毁掉记忆读出；DINOv2特征内容监督替代VQA标注；反事实干预92.0%证明闭环记忆依赖——空间记忆系统的三轴设计checklist
+
 ## 2026-11-24 研究的论文（精选5篇）
 
 1. **StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning** - arXiv:2611.27915
