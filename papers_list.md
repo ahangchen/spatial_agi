@@ -6352,3 +6352,35 @@
    - 关键词: 4D占用预测, 直接4D场建模, 结构化4D高斯, 任意时刻并行采样, 无自回归rollout, 规划感知双向耦合, 自车相对坐标系
    - 文档: papers/2026-12-05_05_StreamOcc_4D_Gaussian_Splatting_Stream_Occupancy_Forecasting.md
    - 亮点: 世界模型的务实形态——未来不是帧序列而是显式可查询的时空场：带时间中心/时长/平面速度的4D高斯覆盖整个预测区间，任意时刻并行采样、零rollout误差累积；规划嵌入反向条件化场景精炼实现感知-规划统一；Occ3D-nuScenes SOTA + 8.0 FPS，与GAMMA/EPGS-World共同指向"显式4D高斯场"作为Spatial AGI统一世界表示
+
+## 2026-12-08 研究的论文（精选5篇）
+
+1. **Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds** - arXiv:2612.07009
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 视频世界模型, 几何脚手架, 体素特征记忆, 先存在后观看, 重访一致性, 决策级世界状态外置, Scene Harness, Meta
+   - 文档: papers/2026-12-08_01_Being_Before_Seeing_Persistent_Video_Worlds_Geometric_Scaffolds.md
+   - 亮点: "commit to existence before appearance"——生成前固定显式3D脚手架，深度控制视角、体素面按几何地址存储生成特征，从结构上斩断"生成→估计→记忆→生成"误差复利回路；重访LPIPS大幅优于SolarWM/MosaicMem，相机精确跟踪；同一世界状态支撑编辑/物理仿真/多人共享/游戏逻辑；Scene Harness轻量LLM五分钟建500m tile——空间即记忆索引、几何即存储结构
+
+2. **Beyond Pixels: Grounding Video World Models with State-Centric Information** - arXiv:2612.07837
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 状态中心世界模型, SCWM状态-渲染解耦, DSWM双流独立噪声, 逆渲染, 混合监督, LLM状态数据增强, 状态空间物理指标, Kyutai
+   - 文档: papers/2026-12-08_02_Beyond_Pixels_Grounding_Video_World_Models_State_Centric_Information.md
+   - 亮点: 受控研究证明显式状态四重红利——小模型学动力学（策略可完全绕过像素训练）、状态空间可解释物理指标、LLM直接编辑117维状态注入先验/纠正策略偏置、双流独立噪声支持逆渲染+混合监督；仅10%配对数据即达全配对性能（gFID差0.4）；认知与感知的算力分层范式，世界状态不要藏在黑盒潜码里
+
+3. **T4D: Comprehending the Dynamic World with MLLMs** - arXiv:2612.07012
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 动态空间智能, 4D空间推理基准, 六维分类(D1-D6), ego-exo配对视角迁移, 实例级3D轨迹, PAF位置寻址融合, TAP轨迹对齐训练, CUHK
+   - 文档: papers/2026-12-08_03_T4D_Comprehending_Dynamic_World_MLLMs.md
+   - 亮点: 首个自顶向下组织的动态空间智能体系——10任务/3250专家审核QA含配对跨视角迁移；物理可检验QA自动管线同产600K训练对；诊断出"轨迹token无图像地址→cross-attention匿名化"失败机制，PAF持久图像平面地址+TAP关闭2D捷径；"几何信息要有地址、有监督才会被使用"——感知-语言接口设计的普适教训
+
+4. **GazeWAM: Intent-Aware Egocentric World Action Models** - arXiv:2612.06653
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 自我中心WAM, 自然视线意图预测, gaze双通道条件(语义裁剪+3D RoPE占位), 决策级评估, look-only负例, Cosmos3双塔, Meta
+   - 文档: papers/2026-12-08_04_GazeWAM_Intent_Aware_Egocentric_World_Action_Models.md
+   - 亮点: 首个从自然gaze读意图的WAM——0.75s过去(视频+头腕+视线)预测2s未来，无指令无旁白；≥3干扰物更近时正确抓取53.9%→61.9%(+8.1)、误伸14.7%→11.1%；只看过去的性能≈给定未来动作旁白——"意图写在眼睛里"；look-then-touch/look-only决策级评估树立运动预测新标准；主动式空间智能的第一块实测基石
+
+5. **Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation** - arXiv:2612.04915
+   - 相关性: ⭐⭐⭐⭐
+   - 关键词: training-free世界生成, 3DGS扩展, 累积世界条件化, 放大率三分区, VLM一致性检验, 局部修复, 自由空间剪枝, 检查驱动步长
+   - 文档: papers/2026-12-08_05_Wayfarer_Expanding_Explorable_3D_Worlds_Consistency_Driven.md
+   - 亮点: 一致性从事后指标升级为全程控制信号——放大率m(x)量化"旧观察值多少信任"（保留/补细节/新建），重投影像素替代模糊渲染作条件，VLM物体级两段检验+整体布局检验+3D自由空间剪枝；长路线保持质量而视频方法退化；"生成-检验-修复"循环是空间内容工业化的质检雏形，观察成熟度可直接迁移为空间记忆置信分层
