@@ -6384,3 +6384,35 @@
    - 关键词: training-free世界生成, 3DGS扩展, 累积世界条件化, 放大率三分区, VLM一致性检验, 局部修复, 自由空间剪枝, 检查驱动步长
    - 文档: papers/2026-12-08_05_Wayfarer_Expanding_Explorable_3D_Worlds_Consistency_Driven.md
    - 亮点: 一致性从事后指标升级为全程控制信号——放大率m(x)量化"旧观察值多少信任"（保留/补细节/新建），重投影像素替代模糊渲染作条件，VLM物体级两段检验+整体布局检验+3D自由空间剪枝；长路线保持质量而视频方法退化；"生成-检验-修复"循环是空间内容工业化的质检雏形，观察成熟度可直接迁移为空间记忆置信分层
+
+## 2026-12-09 研究的论文（精选5篇）
+
+1. **UniWAVE: Unifying World as Video for Embodied Intelligence** - arXiv:2612.11656
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 世界动作模型, 动作视频化, 三正交平面投影, 相机解耦, 双臂chunk打包, 点图模态, flow matching统一架构, 闭环控制, HKUST+KlingAI
+   - 文档: papers/2026-12-09_01_UniWAVE_Unifying_World_as_Video_for_Embodied_Intelligence.md
+   - 亮点: 把动作"翻译"成保持时空连续性的视频语言——机器人坐标系三平面投影+双臂N步chunk单帧打包，无需具身预训练/相机标定/动作专家，单架构统一闭环策略+动作条件世界建模+逆动力学；RoboDojo 21.11%超过带预训练基线、延迟远低于Action Images；"空间知识迁就视频先验"的隐式派极致之作
+
+2. **GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation** - arXiv:2612.11564
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 几何能量监督, ESDF梯度修正目标, 轨迹空间DAgger聚合, 无参考轨迹训练, 迭代路点精化, 冻结π0.5主干, 训练贵推理便宜, Manocha组
+   - 文档: papers/2026-12-09_02_GEAR-Nav_Geometric_Energy_Guided_Vision-Language_Navigation.md
+   - 亮点: 不用一条示范或规划轨迹——ESDF能量梯度+line search作为路点修正监督，配合模型诱导中间路径的DAgger式聚合，把预训练VLA蒸馏成避障导航策略；14步精化中位终点距离8.87m→1.26m，真实世界86.7%逼近VEGA的90.0%且无碰撞间隙反超6.7cm；"解析几何当教师、纯前馈做部署"的蒸馏范式
+
+3. **Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World** - arXiv:2612.11498
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: sim-to-real人形基准, 真实场景3DGS+LiDAR重建, 1K五类材料交互资产, Humanoid Composer agentic示范生成, 跨场景泛化, 任务进度指标, G1+H2跨具身, NTU
+   - 文档: papers/2026-12-09_03_Humanoid_World_Humanoid_Loco-Manipulation_Sim-to-Real_Benchmark.md
+   - 亮点: 50个真实场所毫米级几何+3DGS外观双通道重建、100任务/两具身/三档泛化协议，coding agent零遥操作生成物理验证示范；残酷发现：VLA/WAM训练场景会搬篮子、未见场景0%，跨房间任务50试2成——"现有模型学会的是场景，不是空间"，跨场景泛化被确立为Spatial AGI头号公开问题
+
+4. **STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory** - arXiv:2612.11683
+   - 相关性: ⭐⭐⭐⭐
+   - 关键词: UAV-VLN, 传感器语言化SAPI, 时间多样性帧选择TDFS, 情景记忆终止验证MASV, 假阳性终止, 免训练上下文工程, OpenUAV基准修正, HIT深圳+鹏城实验室
+   - 文档: papers/2026-12-09_04_STEMFly_UAV_Vision-Language_Navigation_Sensor_Temporal_Memory.md
+   - 亮点: 更弱主干（LLaVA-1.5-7B）超越Qwen-2.5-3B驱动的TravelUAV——SR+7.89%/SPL+6.32%/导航误差-9.25m；三个免训练模块证明"上下文工程>主干规模"：连续传感翻译成文本、帧选择按信息增量、终止决策要求检测+记忆相似度双重证据；并顺带修正OpenUAV标注，树立基准自审先例
+
+5. **SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation** - arXiv:2612.11628
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 显式3D空间理解, ManiSpatial-565K轨迹对齐空间QA, 约束唯一性设计, 空间答案条件化动作, 双流MoT逐层K/V, VGGT几何注入, 渐进三阶段训练, SimplerEnv-Spatial基准, 反事实答案干预
+   - 文档: papers/2026-12-09_05_SpaVLA_Explicit_3D_Spatial_Understanding_to_Robotic_Manipulation.md
+   - 亮点: 把空间理解做成控制信号——56.5万条与轨迹对齐的3D空间QA教会VLM"说出"空间关系，答案经逐层K/V硬连接驱动动作专家；SimplerEnv-Spatial 65.6% vs 基线37.3%，真实20cm目的地偏移下68.8%而基线全灭；反事实干预证明答案因果地steering动作——显式空间理解从能力变接口再变控制信号
