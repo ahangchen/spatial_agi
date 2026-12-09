@@ -6416,3 +6416,35 @@
    - 关键词: 显式3D空间理解, ManiSpatial-565K轨迹对齐空间QA, 约束唯一性设计, 空间答案条件化动作, 双流MoT逐层K/V, VGGT几何注入, 渐进三阶段训练, SimplerEnv-Spatial基准, 反事实答案干预
    - 文档: papers/2026-12-09_05_SpaVLA_Explicit_3D_Spatial_Understanding_to_Robotic_Manipulation.md
    - 亮点: 把空间理解做成控制信号——56.5万条与轨迹对齐的3D空间QA教会VLM"说出"空间关系，答案经逐层K/V硬连接驱动动作专家；SimplerEnv-Spatial 65.6% vs 基线37.3%，真实20cm目的地偏移下68.8%而基线全灭；反事实干预证明答案因果地steering动作——显式空间理解从能力变接口再变控制信号
+
+## 2026-12-09 研究的论文（补充批次 · 恢复日1，与凌晨批次并存）
+
+1. **Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World** - arXiv:2612.11498
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: LiDAR+3DGS 数字孪生, humanoid loco-manipulation benchmark, sim-to-real (Pearson 0.910), 空间泛化五轴 (V/S/G/I/C), 物理验证技能库
+   - 机构: NTU MARS Lab, Singapore's Embodied AI Centre 等
+   - 文档: papers/2026-12-09_01_Humanoid_World.md
+
+2. **E0.5: Scalable World-Action Modeling on 3D Foundation Models through Future Geometry Prediction and Backbone Mixtures** - arXiv:2610.36011
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: geometry-native WAM, 3D foundation model backbone (VGGT-Omega), future geometry prediction, noise-level backbone mixture routing, RoboTwin 84.60%, 无具身预训练
+   - 机构: X-Era AI Lab (零念时代), 中山大学 等
+   - 文档: papers/2026-12-09_02_E0.5.md
+
+3. **UniWAVE: Unifying World as Video for Embodied Intelligence** - arXiv:2612.11656
+   - 相关性: ⭐⭐⭐⭐
+   - 关键词: video-only WAM, 正交三平面投影动作视频, unified flow-matching, 零动作专家/零IDM, 闭环控制, 803ms 推理
+   - 机构: HKUST, KlingAI Research (快手可灵)
+   - 文档: papers/2026-12-09_03_UniWAVE.md
+
+4. **Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry** - arXiv:2612.09691
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: Spatial Collapse (空间塌缩), GPE 几何位置嵌入, DoPE 深度RoPE通道, 度量空间推理, SpaBench/SpaDataset, 4B 碾压 235B
+   - 机构: Alibaba Token Hub, 上海交通大学, 浙江大学
+   - 文档: papers/2026-12-09_04_Despa.md
+
+5. **SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation** - arXiv:2612.11628
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 显式3D空间理解→操作, VGGT 几何融合, ManiSpatial-565K 空间QA, 答案条件化 flow-matching 动作专家, SimplerEnv-Spatial 65.6, 可审计空间接口
+   - 机构: 上海人工智能实验室, 浙江大学, 复旦大学 等
+   - 文档: papers/2026-12-09_05_SpaVLA.md
