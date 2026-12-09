@@ -6448,3 +6448,30 @@
    - 关键词: 显式3D空间理解→操作, VGGT 几何融合, ManiSpatial-565K 空间QA, 答案条件化 flow-matching 动作专家, SimplerEnv-Spatial 65.6, 可审计空间接口
    - 机构: 上海人工智能实验室, 浙江大学, 复旦大学 等
    - 文档: papers/2026-12-09_05_SpaVLA.md
+
+## 2026-12-10 研究的论文（精选5篇）
+
+1. **WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild** - arXiv:2612.11709
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: 3D Grounding, VLM, Monocular 3D Detection, Zero-target Rejection
+   - 文档: papers/2026-12-10_01_WorldGround3D_Any-Prompt_Monocular_3D_Grounding_in_the_Wild.md
+
+2. **EVA: Geometry-Grounded Sparse Planning for Robotic Manipulation** - arXiv:2612.09399
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: Robotic Manipulation, VLM Agent, Metric 3D Grounding, Sparse Planning
+   - 文档: papers/2026-12-10_02_EVA_Geometry-Grounded_Sparse_Planning_for_Robotic_Manipulation.md
+
+3. **Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction** - arXiv:2612.01457
+   - 相关性: ⭐⭐⭐⭐⭐
+   - 关键词: Test-Time Compute, Generative 3D Reconstruction, VLM Editing, Coverage Analysis
+   - 文档: papers/2026-12-10_03_Redraft_Dont_Resample_Test-Time_Compute_Scales_in_Generative_3D_Reconstruction.md
+
+4. **Send Probabilities, Not Answers: False Alarms Compound in Multi-Camera VLM Agent Teams** - arXiv:2611.38272
+   - 相关性: ⭐⭐⭐⭐
+   - 关键词: Multi-Agent VLM, Multi-View, Distributed Detection, Probability Fusion
+   - 文档: papers/2026-12-10_04_Send_Probabilities_Not_Answers_False_Alarms_Compound_in_Multi-Camera_VLM_Agent_Teams.md
+
+5. **Quantitative Motion Memory: Enabling Vision-Language Models to Measure Motion Across Videos and Time** - arXiv:2611.37019
+   - 相关性: ⭐⭐⭐⭐
+   - 关键词: Motion Quantification, VLM Tools, Motion Records, Temporal Search
+
